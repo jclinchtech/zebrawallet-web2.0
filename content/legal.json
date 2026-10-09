@@ -1,0 +1,316 @@
+{
+  "terms-of-service": {
+    "source": "https://zebrawallet.org/terms-of-service/",
+    "captured": "2026-10-06",
+    "blocks": [
+      {
+        "tag": "P",
+        "text": "Welcome to our website. If you continue to browse and use this website, you are agreeing to comply with and be bound by the following terms and conditions of use, which together with our privacy policy govern ZebraWallet.org’s relationship with you in relation to this website. If you disagree with any part of these terms and conditions, please do not use our website."
+      },
+      {
+        "tag": "P",
+        "text": "The term ‘ZebraWallet’ or ‘us’ or ‘we’ refers to the owner of the website whose registered office is located in Lagos, Nigeria. The term ‘you’ refers to the user or viewer of our website."
+      },
+      {
+        "tag": "H2",
+        "text": "Website Usage Terms"
+      },
+      {
+        "tag": "P",
+        "text": "The content of the pages of this website is for your general information and use only. It is subject to change without notice."
+      },
+      {
+        "tag": "P",
+        "text": "This website uses cookies to monitor browsing preferences. If you do allow cookies to be used, the following personal information may be stored by us for use by third parties."
+      },
+      {
+        "tag": "P",
+        "text": "Neither we nor any third parties provide any warranty or guarantee as to the accuracy, timeliness, performance, completeness or suitability of the information and materials found or offered on this website for any particular purpose. You acknowledge that such information and materials may contain inaccuracies or errors and we expressly exclude liability for any such inaccuracies or errors to the fullest extent permitted by law."
+      },
+      {
+        "tag": "P",
+        "text": "Your use of any information or materials on this website is entirely at your own risk, for which we shall not be liable. It shall be your own responsibility to ensure that any products, services or information available through this website meet your specific requirements."
+      },
+      {
+        "tag": "P",
+        "text": "This website contains material which is owned by or licensed to us. This material includes, but is not limited to, the design, layout, look, appearance and graphics. Reproduction is prohibited other than in accordance with the copyright notice, which forms part of these terms and conditions."
+      },
+      {
+        "tag": "P",
+        "text": "All trademarks reproduced in this website which are not the property of, or licensed to, the operator are acknowledged on the website."
+      },
+      {
+        "tag": "P",
+        "text": "Unauthorised use of this website may give rise to a claim for damages and/or be a criminal offence."
+      },
+      {
+        "tag": "P",
+        "text": "From time to time this website may also include links to other websites. These links are provided for your convenience to provide further information. They do not signify that we endorse the website(s). We have no responsibility for the content of the linked website(s)."
+      },
+      {
+        "tag": "H2",
+        "text": "Governing Law"
+      },
+      {
+        "tag": "P",
+        "text": "Your use of this website and any dispute arising out of such use is subject to the laws of the Federal Republic of Nigeria, including applicable regulations from the Nigeria Data Protection Act (NDPA), enforced by the Nigeria Data Protection Commission (NDPC)."
+      }
+    ]
+  },
+  "account-deletion": {
+    "source": "https://zebrawallet.org/account-deletion/",
+    "captured": "2026-10-06",
+    "blocks": [
+      {
+        "tag": "H2",
+        "text": "Login Profile"
+      },
+      {
+        "tag": "P",
+        "text": "You can request to delete your login profile, which gives access via the mobile app."
+      },
+      {
+        "tag": "H2",
+        "text": "Monetary Accounts"
+      },
+      {
+        "tag": "P",
+        "text": "You can also request to close any financial accounts you have with us (stored in the ZebraWallet system). Please be aware that:"
+      },
+      {
+        "tag": "P",
+        "text": "In order to close a financial account, there needs to be a zero balance."
+      },
+      {
+        "tag": "P",
+        "text": "Financial account closure is permanent."
+      },
+      {
+        "tag": "P",
+        "text": "We are legally obligated to retain associated personal identification and transaction information for 5 years afterwards, in case of financial disputes and legal investigations."
+      },
+      {
+        "tag": "H2",
+        "text": "Making A Request"
+      },
+      {
+        "tag": "P",
+        "text": "Any requests can be made by email to: info@zebrawallet.org"
+      },
+      {
+        "tag": "H2",
+        "text": "App Recommendations"
+      },
+      {
+        "tag": "P",
+        "text": "We recommend keeping the mobile app installed until after all other requests are fulfilled, as the app makes identity verification simpler."
+      },
+      {
+        "tag": "P",
+        "text": "Uninstalling the mobile app will remove any app data that is stored on the phone."
+      }
+    ]
+  },
+  "privacy-policy": {
+    "source": "https://zebrawallet.org/privacy-policy/",
+    "captured": "2026-10-06",
+    "blocks": [
+      {
+        "tag": "P",
+        "text": "This Privacy Policy outlines how Zebrawallet.org collects, uses, and protects any personal information you provide when using our website."
+      },
+      {
+        "tag": "H2",
+        "text": "Our Commitment to Your Privacy"
+      },
+      {
+        "tag": "P",
+        "text": "ZebraWallet is dedicated to safeguarding your privacy. If we request identifiable information while you use our site, you can be confident it will be handled in accordance with this policy."
+      },
+      {
+        "tag": "P",
+        "text": "We may update this Privacy Policy occasionally. Please check this page regularly to stay informed of any changes. This version is effective as of January 3, 2023."
+      },
+      {
+        "tag": "H2",
+        "text": "Information We May Collect"
+      },
+      {
+        "tag": "P",
+        "text": "Name and job title"
+      },
+      {
+        "tag": "P",
+        "text": "Contact details such as email address"
+      },
+      {
+        "tag": "P",
+        "text": "Demographic data including postal code, preferences, and interests"
+      },
+      {
+        "tag": "P",
+        "text": "Other information relevant to surveys or promotional offers"
+      },
+      {
+        "tag": "H2",
+        "text": "How We Use Your Information"
+      },
+      {
+        "tag": "P",
+        "text": "To better understand your needs and improve our services"
+      },
+      {
+        "tag": "P",
+        "text": "Internal record keeping"
+      },
+      {
+        "tag": "P",
+        "text": "Enhancing our products and services"
+      },
+      {
+        "tag": "P",
+        "text": "Sending promotional emails about new features, special offers, or updates"
+      },
+      {
+        "tag": "P",
+        "text": "Contacting you for market research via email, phone, or mail"
+      },
+      {
+        "tag": "P",
+        "text": "Customizing the website based on your interests"
+      },
+      {
+        "tag": "H2",
+        "text": "Contact Details for Transactions"
+      },
+      {
+        "tag": "P",
+        "text": "To process your transactions, we may temporarily use the phone number and, in some cases, your name. This helps us locate the correct account and complete your transfer securely."
+      },
+      {
+        "tag": "H2",
+        "text": "Images and Documents"
+      },
+      {
+        "tag": "P",
+        "text": "KYC documents: We collect and store identification documents you submit, in compliance with fraud prevention regulations."
+      },
+      {
+        "tag": "P",
+        "text": "Profile images: If you upload a profile photo, we may store and display it to help you visually identify your account."
+      },
+      {
+        "tag": "H2",
+        "text": "Security Measures"
+      },
+      {
+        "tag": "P",
+        "text": "We have implemented appropriate physical, electronic, and managerial procedures to protect your information from unauthorized access or disclosure."
+      },
+      {
+        "tag": "H2",
+        "text": "External Links"
+      },
+      {
+        "tag": "P",
+        "text": "Our website may contain links to other websites. Once you leave ZebraWallet.com, we are not responsible for the privacy practices of those external sites. Please review their privacy policies before sharing any personal information."
+      },
+      {
+        "tag": "H2",
+        "text": "Your Data Protection Rights"
+      },
+      {
+        "tag": "P",
+        "text": "ZebraWallet ensures you have full control over your personal data. You are entitled to:"
+      },
+      {
+        "tag": "P",
+        "text": "The right to access: You can request copies of your personal data. A small fee may apply."
+      },
+      {
+        "tag": "P",
+        "text": "The right to rectification: You can ask us to correct inaccurate or incomplete data."
+      },
+      {
+        "tag": "P",
+        "text": "The right to erasure: You can request deletion of your personal data under certain conditions."
+      },
+      {
+        "tag": "P",
+        "text": "The right to restrict processing: You can ask us to limit how we process your data under specific circumstances."
+      },
+      {
+        "tag": "P",
+        "text": "The right to object to processing: You can object to our processing of your personal data."
+      },
+      {
+        "tag": "P",
+        "text": "The right to data portability: You can request that we transfer your data to another organization or directly to you, under certain conditions."
+      },
+      {
+        "tag": "P",
+        "text": "We will respond to your request within one month."
+      },
+      {
+        "tag": "P",
+        "text": "To exercise any of these rights, please contact us:"
+      },
+      {
+        "tag": "P",
+        "text": "Call us at: 0807 881 0668"
+      },
+      {
+        "tag": "P",
+        "text": "Email us at: info@zebrawallet.org"
+      },
+      {
+        "tag": "H2",
+        "text": "Cookies and Tracking Technologies"
+      },
+      {
+        "tag": "P",
+        "text": "Cookies are small text files placed on your device to help us understand how visitors use our site. For more information, visit allaboutcookies.org."
+      },
+      {
+        "tag": "H2",
+        "text": "How We Use Cookies"
+      },
+      {
+        "tag": "P",
+        "text": "Analyze website usage"
+      },
+      {
+        "tag": "P",
+        "text": "Improve user experience"
+      },
+      {
+        "tag": "P",
+        "text": "Remember your preferences and location"
+      },
+      {
+        "tag": "P",
+        "text": "Support advertising and marketing efforts"
+      },
+      {
+        "tag": "H2",
+        "text": "Types of Cookies We Use"
+      },
+      {
+        "tag": "P",
+        "text": "Functionality cookies: These help us remember your settings, such as language and location."
+      },
+      {
+        "tag": "P",
+        "text": "Advertising cookies: These track your browsing behavior to show relevant ads and may share limited data with advertising partners."
+      },
+      {
+        "tag": "H2",
+        "text": "Managing Cookies"
+      },
+      {
+        "tag": "P",
+        "text": "You can set your browser to decline or delete cookies. However, some features of our website may not function properly without them."
+      }
+    ]
+  }
+}

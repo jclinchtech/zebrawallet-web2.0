@@ -1,0 +1,756 @@
+{
+  "tool": "comp-spec",
+  "version": 1,
+  "createdAt": "2026-10-06T17:19:19.334Z",
+  "comp": ".impeccable/mocks/approved-signal-desktop.png",
+  "warnings": [
+    "region phone: the artwork runs off the box on the bottom (its ink reaches the edge over 35% of that side). Widen the region so the box holds the whole shape with a margin; a plate placed with object-fit: cover on this box would be cut there.",
+    "region banking-detail: the artwork runs off the box on the left and top (its ink reaches the edge over 35% of that side). Widen the region so the box holds the whole shape with a margin; a plate placed with object-fit: cover on this box would be cut there."
+  ],
+  "uncoveredInkCells": [],
+  "compSize": {
+    "width": 1084,
+    "height": 995
+  },
+  "aspect": 1.0894,
+  "orientation": "landscape",
+  "palette": [
+    {
+      "hex": "#101711",
+      "coverage": 0.621
+    },
+    {
+      "hex": "#f5f4ec",
+      "coverage": 0.2805
+    },
+    {
+      "hex": "#f8ca46",
+      "coverage": 0.0395
+    },
+    {
+      "hex": "#bab2ac",
+      "coverage": 0.034
+    },
+    {
+      "hex": "#3b2816",
+      "coverage": 0.0249
+    }
+  ],
+  "bands": [
+    {
+      "y": 0.0342,
+      "strength": 0.2472
+    },
+    {
+      "y": 0.1453,
+      "strength": 0.7191
+    },
+    {
+      "y": 0.188,
+      "strength": 0.4458
+    },
+    {
+      "y": 0.2222,
+      "strength": 0.5175
+    },
+    {
+      "y": 0.265,
+      "strength": 0.7457
+    },
+    {
+      "y": 0.3077,
+      "strength": 0.3402
+    },
+    {
+      "y": 0.3333,
+      "strength": 0.2533
+    },
+    {
+      "y": 0.3761,
+      "strength": 0.4342
+    },
+    {
+      "y": 0.4444,
+      "strength": 1
+    },
+    {
+      "y": 0.4957,
+      "strength": 0.4927
+    },
+    {
+      "y": 0.5214,
+      "strength": 0.256
+    },
+    {
+      "y": 0.5812,
+      "strength": 1
+    },
+    {
+      "y": 0.6154,
+      "strength": 0.2696
+    },
+    {
+      "y": 0.641,
+      "strength": 0.4214
+    },
+    {
+      "y": 0.735,
+      "strength": 0.207
+    },
+    {
+      "y": 0.7949,
+      "strength": 1
+    },
+    {
+      "y": 0.8462,
+      "strength": 0.3098
+    },
+    {
+      "y": 0.8889,
+      "strength": 0.2683
+    },
+    {
+      "y": 0.9231,
+      "strength": 0.3002
+    },
+    {
+      "y": 0.9487,
+      "strength": 0.3843
+    },
+    {
+      "y": 0.9829,
+      "strength": 0.3681
+    }
+  ],
+  "regions": [
+    {
+      "id": "navigation",
+      "kind": "control",
+      "note": "Authentic logo, section links and two portal actions",
+      "grid": "A0:J0",
+      "coverBox": {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 0.1
+      },
+      "box": {
+        "x": 0.8579,
+        "y": 0,
+        "w": 0.1107,
+        "h": 0.0543
+      },
+      "px": {
+        "x": 930,
+        "y": 0,
+        "w": 120,
+        "h": 54
+      },
+      "aspect": 2.2222,
+      "palette": [
+        {
+          "hex": "#f8c844",
+          "coverage": 0.4797
+        },
+        {
+          "hex": "#0d170f",
+          "coverage": 0.3857
+        },
+        {
+          "hex": "#a7872b",
+          "coverage": 0.0631
+        },
+        {
+          "hex": "#353518",
+          "coverage": 0.0603
+        },
+        {
+          "hex": "#c2a238",
+          "coverage": 0.0112
+        }
+      ],
+      "detail": {
+        "energy": 16.2999
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "lead",
+      "kind": "text",
+      "note": "Your money. Within reach. Two lines; white and yellow",
+      "grid": "A1:E2",
+      "coverBox": {
+        "x": 0,
+        "y": 0.1,
+        "w": 0.5,
+        "h": 0.2
+      },
+      "box": {
+        "x": 0.0277,
+        "y": 0.1186,
+        "w": 0.4723,
+        "h": 0.1568
+      },
+      "px": {
+        "x": 30,
+        "y": 118,
+        "w": 512,
+        "h": 156
+      },
+      "aspect": 3.2821,
+      "palette": [
+        {
+          "hex": "#0b160c",
+          "coverage": 0.6462
+        },
+        {
+          "hex": "#f7ca45",
+          "coverage": 0.1843
+        },
+        {
+          "hex": "#f7f6f3",
+          "coverage": 0.1538
+        },
+        {
+          "hex": "#a28836",
+          "coverage": 0.0081
+        },
+        {
+          "hex": "#483f18",
+          "coverage": 0.0076
+        }
+      ],
+      "detail": {
+        "energy": 57.6894
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "type": {
+        "comp": {
+          "lines": 2,
+          "glyphs": 18,
+          "capHeightPx": 59.9,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.6858,
+          "advTall": 0.6858,
+          "advX": 0.6858,
+          "gap": 0.0585,
+          "xRatio": 0.7234,
+          "stemW": 0.2347,
+          "contrast": 1.1731,
+          "serif": 0.9755,
+          "densTall": 0.604,
+          "densX": 0.6734,
+          "weight": 0.604
+        },
+        "widthClass": "normal",
+        "weightClass": "bold"
+      }
+    },
+    {
+      "id": "hero-copy",
+      "kind": "text",
+      "note": "Authorized copy explains built-in feature-phone banking without mobile data",
+      "grid": "A2:E3",
+      "coverBox": {
+        "x": 0,
+        "y": 0.2,
+        "w": 0.5,
+        "h": 0.2
+      },
+      "box": {
+        "x": 0.0332,
+        "y": 0.2,
+        "w": 0.238,
+        "h": 0.0724
+      },
+      "px": {
+        "x": 36,
+        "y": 199,
+        "w": 258,
+        "h": 72
+      },
+      "aspect": 3.5833,
+      "palette": [
+        {
+          "hex": "#0a140b",
+          "coverage": 0.4921
+        },
+        {
+          "hex": "#f8ca46",
+          "coverage": 0.4315
+        },
+        {
+          "hex": "#4b401a",
+          "coverage": 0.0298
+        },
+        {
+          "hex": "#9f8635",
+          "coverage": 0.0243
+        },
+        {
+          "hex": "#c7a840",
+          "coverage": 0.0223
+        }
+      ],
+      "detail": {
+        "energy": 38.2555
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "hero-actions",
+      "kind": "control",
+      "note": "Shared primary and secondary buttons; mobile overlays lower phone",
+      "grid": "A3:D3",
+      "coverBox": {
+        "x": 0,
+        "y": 0.3,
+        "w": 0.4,
+        "h": 0.1
+      },
+      "box": {
+        "x": 0.0332,
+        "y": 0.3186,
+        "w": 0.3542,
+        "h": 0.0663
+      },
+      "px": {
+        "x": 36,
+        "y": 317,
+        "w": 384,
+        "h": 66
+      },
+      "aspect": 5.8182,
+      "palette": [
+        {
+          "hex": "#091509",
+          "coverage": 0.6495
+        },
+        {
+          "hex": "#f8ca46",
+          "coverage": 0.2774
+        },
+        {
+          "hex": "#6d6b6b",
+          "coverage": 0.0292
+        },
+        {
+          "hex": "#abaca9",
+          "coverage": 0.0252
+        },
+        {
+          "hex": "#f8e647",
+          "coverage": 0.0186
+        }
+      ],
+      "detail": {
+        "energy": 34.1656
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "phone",
+      "kind": "plate",
+      "note": "Transparent feature phone crosses charcoal-to-cream boundary, with real readable app screen",
+      "grid": "F0:H4",
+      "box": {
+        "x": 0.5,
+        "y": 0,
+        "w": 0.3,
+        "h": 0.5
+      },
+      "px": {
+        "x": 542,
+        "y": 0,
+        "w": 325,
+        "h": 498
+      },
+      "aspect": 0.6526,
+      "palette": [
+        {
+          "hex": "#151816",
+          "coverage": 0.8548
+        },
+        {
+          "hex": "#f7c94b",
+          "coverage": 0.0441
+        },
+        {
+          "hex": "#40403f",
+          "coverage": 0.0375
+        },
+        {
+          "hex": "#efeee4",
+          "coverage": 0.0347
+        },
+        {
+          "hex": "#d5ccc3",
+          "coverage": 0.0288
+        }
+      ],
+      "detail": {
+        "energy": 22.522
+      },
+      "medium": "raster",
+      "clipped": [
+        "bottom"
+      ],
+      "plate": "assets/plates/phone.png",
+      "text": null
+    },
+    {
+      "id": "zebra-emblem",
+      "kind": "plate",
+      "note": "User-authorized standalone yellow authentic emblem replaces SIM card",
+      "grid": "H1:J3",
+      "box": {
+        "x": 0.7,
+        "y": 0.1,
+        "w": 0.3,
+        "h": 0.3
+      },
+      "px": {
+        "x": 759,
+        "y": 100,
+        "w": 325,
+        "h": 299
+      },
+      "aspect": 1.087,
+      "palette": [
+        {
+          "hex": "#101510",
+          "coverage": 0.8209
+        },
+        {
+          "hex": "#e7ba66",
+          "coverage": 0.109
+        },
+        {
+          "hex": "#3f3322",
+          "coverage": 0.0344
+        },
+        {
+          "hex": "#3d3b3b",
+          "coverage": 0.0182
+        },
+        {
+          "hex": "#f6c84b",
+          "coverage": 0.0175
+        }
+      ],
+      "detail": {
+        "energy": 15.335
+      },
+      "medium": "raster",
+      "plate": "assets/plates/zebra-emblem.png",
+      "text": null
+    },
+    {
+      "id": "services",
+      "kind": "text",
+      "note": "Three services in a single cream strip with reserved phone clearance",
+      "grid": "A4:J5",
+      "box": {
+        "x": 0,
+        "y": 0.4,
+        "w": 1,
+        "h": 0.2
+      },
+      "px": {
+        "x": 0,
+        "y": 398,
+        "w": 1084,
+        "h": 199
+      },
+      "aspect": 5.4472,
+      "palette": [
+        {
+          "hex": "#f6f6e9",
+          "coverage": 0.6277
+        },
+        {
+          "hex": "#0e160e",
+          "coverage": 0.2947
+        },
+        {
+          "hex": "#beb9b3",
+          "coverage": 0.0282
+        },
+        {
+          "hex": "#f8e7a8",
+          "coverage": 0.0276
+        },
+        {
+          "hex": "#40403d",
+          "coverage": 0.0218
+        }
+      ],
+      "detail": {
+        "energy": 30.4763
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "banking-copy",
+      "kind": "text",
+      "note": "Your phone. Your wallet. Heading, concise supporting copy and link",
+      "grid": "A6:D7",
+      "box": {
+        "x": 0,
+        "y": 0.6,
+        "w": 0.4,
+        "h": 0.2
+      },
+      "px": {
+        "x": 0,
+        "y": 597,
+        "w": 434,
+        "h": 199
+      },
+      "aspect": 2.1809,
+      "palette": [
+        {
+          "hex": "#f8f8f7",
+          "coverage": 0.8987
+        },
+        {
+          "hex": "#0b0a0a",
+          "coverage": 0.0404
+        },
+        {
+          "hex": "#f8c842",
+          "coverage": 0.0385
+        },
+        {
+          "hex": "#5a5960",
+          "coverage": 0.0117
+        },
+        {
+          "hex": "#bfbfc2",
+          "coverage": 0.0107
+        }
+      ],
+      "detail": {
+        "energy": 29.3445
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "banking-detail",
+      "kind": "plate",
+      "note": "Feature-phone detail with yellow emblem; no SIM or chip",
+      "grid": "E5:J7",
+      "box": {
+        "x": 0.4,
+        "y": 0.5,
+        "w": 0.6,
+        "h": 0.3
+      },
+      "px": {
+        "x": 434,
+        "y": 498,
+        "w": 650,
+        "h": 299
+      },
+      "aspect": 2.1739,
+      "palette": [
+        {
+          "hex": "#f2efe6",
+          "coverage": 0.5412
+        },
+        {
+          "hex": "#151411",
+          "coverage": 0.2053
+        },
+        {
+          "hex": "#beb4ad",
+          "coverage": 0.1178
+        },
+        {
+          "hex": "#dcad54",
+          "coverage": 0.0971
+        },
+        {
+          "hex": "#90877d",
+          "coverage": 0.0387
+        }
+      ],
+      "detail": {
+        "energy": 20.2182
+      },
+      "medium": "raster",
+      "clipped": [
+        "left",
+        "top"
+      ],
+      "plate": "assets/plates/banking-detail.png",
+      "text": null
+    },
+    {
+      "id": "merchant",
+      "kind": "plate",
+      "note": "Illustrative Nigerian merchant using feature phone",
+      "grid": "A8:E9",
+      "box": {
+        "x": 0,
+        "y": 0.8,
+        "w": 0.5,
+        "h": 0.2
+      },
+      "px": {
+        "x": 0,
+        "y": 796,
+        "w": 542,
+        "h": 199
+      },
+      "aspect": 2.7236,
+      "palette": [
+        {
+          "hex": "#161814",
+          "coverage": 0.5989
+        },
+        {
+          "hex": "#3c2816",
+          "coverage": 0.2302
+        },
+        {
+          "hex": "#6c4a12",
+          "coverage": 0.069
+        },
+        {
+          "hex": "#59493e",
+          "coverage": 0.0652
+        },
+        {
+          "hex": "#b98724",
+          "coverage": 0.0367
+        }
+      ],
+      "detail": {
+        "energy": 27.2628
+      },
+      "medium": "raster",
+      "plate": "assets/plates/merchant.png",
+      "text": null
+    },
+    {
+      "id": "agent-copy",
+      "kind": "text",
+      "note": "Grow with ZebraWallet, brief invitation, primary agent action",
+      "grid": "F8:J9",
+      "coverBox": {
+        "x": 0.5,
+        "y": 0.8,
+        "w": 0.5,
+        "h": 0.2
+      },
+      "box": {
+        "x": 0.5277,
+        "y": 0.8121,
+        "w": 0.3321,
+        "h": 0.1206
+      },
+      "px": {
+        "x": 572,
+        "y": 808,
+        "w": 360,
+        "h": 120
+      },
+      "aspect": 3,
+      "palette": [
+        {
+          "hex": "#111716",
+          "coverage": 0.7909
+        },
+        {
+          "hex": "#f7cb44",
+          "coverage": 0.1425
+        },
+        {
+          "hex": "#eaeae9",
+          "coverage": 0.036
+        },
+        {
+          "hex": "#4f4f4f",
+          "coverage": 0.0176
+        },
+        {
+          "hex": "#a2a2a2",
+          "coverage": 0.013
+        }
+      ],
+      "detail": {
+        "energy": 42.386
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "footer",
+      "kind": "control",
+      "note": "Compact dark footer with every public route",
+      "grid": "A9:J9",
+      "coverBox": {
+        "x": 0,
+        "y": 0.9,
+        "w": 1,
+        "h": 0.1
+      },
+      "box": {
+        "x": 0.0277,
+        "y": 0.9005,
+        "w": 0.3653,
+        "h": 0.0965
+      },
+      "px": {
+        "x": 30,
+        "y": 896,
+        "w": 396,
+        "h": 96
+      },
+      "aspect": 4.125,
+      "palette": [
+        {
+          "hex": "#131715",
+          "coverage": 0.6826
+        },
+        {
+          "hex": "#3b2615",
+          "coverage": 0.1581
+        },
+        {
+          "hex": "#74450f",
+          "coverage": 0.062
+        },
+        {
+          "hex": "#3d3c37",
+          "coverage": 0.0548
+        },
+        {
+          "hex": "#9e6b26",
+          "coverage": 0.0425
+        }
+      ],
+      "detail": {
+        "energy": 37.2051
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    }
+  ]
+}

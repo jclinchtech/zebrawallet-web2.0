@@ -1,0 +1,1426 @@
+[
+  {
+    "buttons": [
+      {
+        "fontSize": "13px",
+        "height": 44,
+        "label": "Sign in",
+        "radius": "0px"
+      },
+      {
+        "fontSize": "13px",
+        "height": 44,
+        "label": "Get started",
+        "radius": "4px"
+      },
+      {
+        "fontSize": "14px",
+        "height": 48,
+        "label": "Get started",
+        "radius": "4px"
+      },
+      {
+        "fontSize": "14px",
+        "height": 48,
+        "label": "See how it works",
+        "radius": "4px"
+      },
+      {
+        "fontSize": "14px",
+        "height": 48,
+        "label": "Meet ZebraWallet",
+        "radius": "0px"
+      },
+      {
+        "fontSize": "14px",
+        "height": 48,
+        "label": "Become an agent",
+        "radius": "4px"
+      }
+    ],
+    "canonical": "https://zebrawallet.org/",
+    "h1Count": 1,
+    "images": [
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "Feature phone displaying the ZebraWallet app with Send money, Pay bills and Buy airtime",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "Close-up of a feature phone beside the yellow ZebraWallet emblem",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative Nigerian merchant using a feature phone in his shop",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      }
+    ],
+    "overflow": false,
+    "phone": {
+      "buttonsOverlapPhone": [
+        false,
+        false
+      ],
+      "ctaBackground": "rgba(0, 0, 0, 0)",
+      "ctaZ": "4",
+      "labelClearance": 24,
+      "overhang": 78
+    },
+    "scrollWidth": 1430,
+    "title": "Your money. Within reach. | ZebraWallet",
+    "url": "http://127.0.0.1:3100/",
+    "width": 1440
+  },
+  {
+    "buttons": [
+      {
+        "fontSize": "13px",
+        "height": 44,
+        "label": "Sign in",
+        "radius": "0px"
+      },
+      {
+        "fontSize": "13px",
+        "height": 44,
+        "label": "Get started",
+        "radius": "4px"
+      },
+      {
+        "fontSize": "14px",
+        "height": 48,
+        "label": "Get started",
+        "radius": "4px"
+      },
+      {
+        "fontSize": "14px",
+        "height": 48,
+        "label": "Contact us",
+        "radius": "4px"
+      }
+    ],
+    "canonical": "https://zebrawallet.org/about-us/",
+    "h1Count": 1,
+    "images": [
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative Nigerian shop owners using a feature phone together",
+        "loaded": true
+      },
+      {
+        "alt": "Mohammed Santuraki",
+        "loaded": true
+      },
+      {
+        "alt": "Abdulmumin Ibrahim",
+        "loaded": true
+      },
+      {
+        "alt": "Isa Aliyushata",
+        "loaded": true
+      },
+      {
+        "alt": "Andrew Edoja",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      }
+    ],
+    "overflow": false,
+    "phone": null,
+    "scrollWidth": 1430,
+    "title": "About us | ZebraWallet",
+    "url": "http://127.0.0.1:3100/about-us/",
+    "width": 1440
+  },
+  {
+    "buttons": [
+      {
+        "fontSize": "13px",
+        "height": 44,
+        "label": "Sign in",
+        "radius": "0px"
+      },
+      {
+        "fontSize": "13px",
+        "height": 44,
+        "label": "Get started",
+        "radius": "4px"
+      },
+      {
+        "fontSize": "14px",
+        "height": 48,
+        "label": "Send message",
+        "radius": "4px"
+      },
+      {
+        "fontSize": "14px",
+        "height": 48,
+        "label": "Sign me up",
+        "radius": "4px"
+      }
+    ],
+    "canonical": "https://zebrawallet.org/contact-us/",
+    "h1Count": 1,
+    "images": [
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      }
+    ],
+    "overflow": false,
+    "phone": null,
+    "scrollWidth": 1430,
+    "title": "Contact us | ZebraWallet",
+    "url": "http://127.0.0.1:3100/contact-us/",
+    "width": 1440
+  },
+  {
+    "buttons": [
+      {
+        "fontSize": "13px",
+        "height": 44,
+        "label": "Sign in",
+        "radius": "0px"
+      },
+      {
+        "fontSize": "13px",
+        "height": 44,
+        "label": "Get started",
+        "radius": "4px"
+      }
+    ],
+    "canonical": "https://zebrawallet.org/privacy-policy/",
+    "h1Count": 1,
+    "images": [
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      }
+    ],
+    "overflow": false,
+    "phone": null,
+    "scrollWidth": 1430,
+    "title": "Privacy policy | ZebraWallet",
+    "url": "http://127.0.0.1:3100/privacy-policy/",
+    "width": 1440
+  },
+  {
+    "buttons": [
+      {
+        "fontSize": "13px",
+        "height": 44,
+        "label": "Sign in",
+        "radius": "0px"
+      },
+      {
+        "fontSize": "13px",
+        "height": 44,
+        "label": "Get started",
+        "radius": "4px"
+      }
+    ],
+    "canonical": "https://zebrawallet.org/terms-of-service/",
+    "h1Count": 1,
+    "images": [
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      }
+    ],
+    "overflow": false,
+    "phone": null,
+    "scrollWidth": 1430,
+    "title": "Terms of service | ZebraWallet",
+    "url": "http://127.0.0.1:3100/terms-of-service/",
+    "width": 1440
+  },
+  {
+    "buttons": [
+      {
+        "fontSize": "13px",
+        "height": 44,
+        "label": "Sign in",
+        "radius": "0px"
+      },
+      {
+        "fontSize": "13px",
+        "height": 44,
+        "label": "Get started",
+        "radius": "4px"
+      },
+      {
+        "fontSize": "14px",
+        "height": 48,
+        "label": "Email the team",
+        "radius": "0px"
+      }
+    ],
+    "canonical": "https://zebrawallet.org/account-deletion/",
+    "h1Count": 1,
+    "images": [
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      }
+    ],
+    "overflow": false,
+    "phone": null,
+    "scrollWidth": 1430,
+    "title": "Account deletion | ZebraWallet",
+    "url": "http://127.0.0.1:3100/account-deletion/",
+    "width": 1440
+  },
+  {
+    "buttons": [
+      {
+        "fontSize": "13px",
+        "height": 44,
+        "label": "",
+        "radius": "4px"
+      },
+      {
+        "fontSize": "14px",
+        "height": 48,
+        "label": "Get started",
+        "radius": "4px"
+      },
+      {
+        "fontSize": "14px",
+        "height": 48,
+        "label": "See how it works",
+        "radius": "4px"
+      },
+      {
+        "fontSize": "14px",
+        "height": 48,
+        "label": "Meet ZebraWallet",
+        "radius": "0px"
+      },
+      {
+        "fontSize": "14px",
+        "height": 48,
+        "label": "Become an agent",
+        "radius": "4px"
+      }
+    ],
+    "canonical": "https://zebrawallet.org/",
+    "h1Count": 1,
+    "images": [
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "Feature phone displaying the ZebraWallet app with Send money, Pay bills and Buy airtime",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "Close-up of a feature phone beside the yellow ZebraWallet emblem",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative Nigerian merchant using a feature phone in his shop",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      }
+    ],
+    "overflow": false,
+    "phone": {
+      "buttonsOverlapPhone": [
+        true,
+        true
+      ],
+      "ctaBackground": "rgb(16, 23, 17)",
+      "ctaZ": "5",
+      "labelClearance": 42,
+      "overhang": 58
+    },
+    "scrollWidth": 380,
+    "title": "Your money. Within reach. | ZebraWallet",
+    "url": "http://127.0.0.1:3100/",
+    "width": 390
+  },
+  {
+    "buttons": [
+      {
+        "fontSize": "13px",
+        "height": 44,
+        "label": "",
+        "radius": "4px"
+      },
+      {
+        "fontSize": "14px",
+        "height": 48,
+        "label": "Get started",
+        "radius": "4px"
+      },
+      {
+        "fontSize": "14px",
+        "height": 48,
+        "label": "Contact us",
+        "radius": "4px"
+      }
+    ],
+    "canonical": "https://zebrawallet.org/about-us/",
+    "h1Count": 1,
+    "images": [
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative Nigerian shop owners using a feature phone together",
+        "loaded": true
+      },
+      {
+        "alt": "Mohammed Santuraki",
+        "loaded": false
+      },
+      {
+        "alt": "Abdulmumin Ibrahim",
+        "loaded": false
+      },
+      {
+        "alt": "Isa Aliyushata",
+        "loaded": false
+      },
+      {
+        "alt": "Andrew Edoja",
+        "loaded": false
+      },
+      {
+        "alt": "",
+        "loaded": true
+      }
+    ],
+    "overflow": false,
+    "phone": null,
+    "scrollWidth": 380,
+    "title": "About us | ZebraWallet",
+    "url": "http://127.0.0.1:3100/about-us/",
+    "width": 390
+  },
+  {
+    "buttons": [
+      {
+        "fontSize": "13px",
+        "height": 44,
+        "label": "",
+        "radius": "4px"
+      },
+      {
+        "fontSize": "14px",
+        "height": 48,
+        "label": "Send message",
+        "radius": "4px"
+      },
+      {
+        "fontSize": "14px",
+        "height": 48,
+        "label": "Sign me up",
+        "radius": "4px"
+      }
+    ],
+    "canonical": "https://zebrawallet.org/contact-us/",
+    "h1Count": 1,
+    "images": [
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      }
+    ],
+    "overflow": false,
+    "phone": null,
+    "scrollWidth": 380,
+    "title": "Contact us | ZebraWallet",
+    "url": "http://127.0.0.1:3100/contact-us/",
+    "width": 390
+  },
+  {
+    "buttons": [
+      {
+        "fontSize": "13px",
+        "height": 44,
+        "label": "",
+        "radius": "4px"
+      }
+    ],
+    "canonical": "https://zebrawallet.org/privacy-policy/",
+    "h1Count": 1,
+    "images": [
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      }
+    ],
+    "overflow": false,
+    "phone": null,
+    "scrollWidth": 380,
+    "title": "Privacy policy | ZebraWallet",
+    "url": "http://127.0.0.1:3100/privacy-policy/",
+    "width": 390
+  },
+  {
+    "buttons": [
+      {
+        "fontSize": "13px",
+        "height": 44,
+        "label": "",
+        "radius": "4px"
+      }
+    ],
+    "canonical": "https://zebrawallet.org/terms-of-service/",
+    "h1Count": 1,
+    "images": [
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      }
+    ],
+    "overflow": false,
+    "phone": null,
+    "scrollWidth": 380,
+    "title": "Terms of service | ZebraWallet",
+    "url": "http://127.0.0.1:3100/terms-of-service/",
+    "width": 390
+  },
+  {
+    "buttons": [
+      {
+        "fontSize": "13px",
+        "height": 44,
+        "label": "",
+        "radius": "4px"
+      },
+      {
+        "fontSize": "14px",
+        "height": 48,
+        "label": "Email the team",
+        "radius": "0px"
+      }
+    ],
+    "canonical": "https://zebrawallet.org/account-deletion/",
+    "h1Count": 1,
+    "images": [
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      }
+    ],
+    "overflow": false,
+    "phone": null,
+    "scrollWidth": 380,
+    "title": "Account deletion | ZebraWallet",
+    "url": "http://127.0.0.1:3100/account-deletion/",
+    "width": 390
+  },
+  {
+    "buttons": [
+      {
+        "fontSize": "13px",
+        "height": 44,
+        "label": "",
+        "radius": "4px"
+      },
+      {
+        "fontSize": "14px",
+        "height": 60.375,
+        "label": "Get started",
+        "radius": "4px"
+      },
+      {
+        "fontSize": "14px",
+        "height": 60.375,
+        "label": "See how it works",
+        "radius": "4px"
+      },
+      {
+        "fontSize": "14px",
+        "height": 48,
+        "label": "Meet ZebraWallet",
+        "radius": "0px"
+      },
+      {
+        "fontSize": "14px",
+        "height": 48,
+        "label": "Become an agent",
+        "radius": "4px"
+      }
+    ],
+    "canonical": "https://zebrawallet.org/",
+    "h1Count": 1,
+    "images": [
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "Feature phone displaying the ZebraWallet app with Send money, Pay bills and Buy airtime",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "Close-up of a feature phone beside the yellow ZebraWallet emblem",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative Nigerian merchant using a feature phone in his shop",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      }
+    ],
+    "overflow": false,
+    "phone": {
+      "buttonsOverlapPhone": [
+        true,
+        true
+      ],
+      "ctaBackground": "rgb(16, 23, 17)",
+      "ctaZ": "5",
+      "labelClearance": 42,
+      "overhang": 58
+    },
+    "scrollWidth": 310,
+    "title": "Your money. Within reach. | ZebraWallet",
+    "url": "http://127.0.0.1:3100/",
+    "width": 320
+  },
+  {
+    "buttons": [
+      {
+        "fontSize": "13px",
+        "height": 44,
+        "label": "",
+        "radius": "4px"
+      },
+      {
+        "fontSize": "14px",
+        "height": 48,
+        "label": "Get started",
+        "radius": "4px"
+      },
+      {
+        "fontSize": "14px",
+        "height": 48,
+        "label": "See how it works",
+        "radius": "4px"
+      },
+      {
+        "fontSize": "14px",
+        "height": 48,
+        "label": "Meet ZebraWallet",
+        "radius": "0px"
+      },
+      {
+        "fontSize": "14px",
+        "height": 48,
+        "label": "Become an agent",
+        "radius": "4px"
+      }
+    ],
+    "canonical": "https://zebrawallet.org/",
+    "h1Count": 1,
+    "images": [
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "Feature phone displaying the ZebraWallet app with Send money, Pay bills and Buy airtime",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "Close-up of a feature phone beside the yellow ZebraWallet emblem",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative Nigerian merchant using a feature phone in his shop",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      }
+    ],
+    "overflow": false,
+    "phone": {
+      "buttonsOverlapPhone": [
+        false,
+        false
+      ],
+      "ctaBackground": "rgba(0, 0, 0, 0)",
+      "ctaZ": "4",
+      "labelClearance": 32,
+      "overhang": 58
+    },
+    "scrollWidth": 758,
+    "title": "Your money. Within reach. | ZebraWallet",
+    "url": "http://127.0.0.1:3100/",
+    "width": 768
+  },
+  {
+    "buttons": [
+      {
+        "fontSize": "13px",
+        "height": 44,
+        "label": "",
+        "radius": "4px"
+      },
+      {
+        "fontSize": "14px",
+        "height": 48,
+        "label": "Get started",
+        "radius": "4px"
+      },
+      {
+        "fontSize": "14px",
+        "height": 48,
+        "label": "See how it works",
+        "radius": "4px"
+      },
+      {
+        "fontSize": "14px",
+        "height": 48,
+        "label": "Meet ZebraWallet",
+        "radius": "0px"
+      },
+      {
+        "fontSize": "14px",
+        "height": 48,
+        "label": "Become an agent",
+        "radius": "4px"
+      }
+    ],
+    "canonical": "https://zebrawallet.org/",
+    "h1Count": 1,
+    "images": [
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "Feature phone displaying the ZebraWallet app with Send money, Pay bills and Buy airtime",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "Close-up of a feature phone beside the yellow ZebraWallet emblem",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative Nigerian merchant using a feature phone in his shop",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      }
+    ],
+    "overflow": false,
+    "phone": {
+      "buttonsOverlapPhone": [
+        true,
+        true
+      ],
+      "ctaBackground": "rgb(16, 23, 17)",
+      "ctaZ": "5",
+      "labelClearance": 42,
+      "overhang": 58
+    },
+    "scrollWidth": 710,
+    "title": "Your money. Within reach. | ZebraWallet",
+    "url": "http://127.0.0.1:3100/",
+    "width": 720
+  },
+  {
+    "buttons": [
+      {
+        "fontSize": "13px",
+        "height": 44,
+        "label": "",
+        "radius": "4px"
+      },
+      {
+        "fontSize": "14px",
+        "height": 48,
+        "label": "Get started",
+        "radius": "4px"
+      },
+      {
+        "fontSize": "14px",
+        "height": 48,
+        "label": "See how it works",
+        "radius": "4px"
+      },
+      {
+        "fontSize": "14px",
+        "height": 48,
+        "label": "Meet ZebraWallet",
+        "radius": "0px"
+      },
+      {
+        "fontSize": "14px",
+        "height": 48,
+        "label": "Become an agent",
+        "radius": "4px"
+      }
+    ],
+    "canonical": "https://zebrawallet.org/",
+    "h1Count": 1,
+    "images": [
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "Feature phone displaying the ZebraWallet app with Send money, Pay bills and Buy airtime",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "Close-up of a feature phone beside the yellow ZebraWallet emblem",
+        "loaded": false
+      },
+      {
+        "alt": "Illustrative Nigerian merchant using a feature phone in his shop",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      }
+    ],
+    "overflow": false,
+    "phone": {
+      "buttonsOverlapPhone": [
+        true,
+        true
+      ],
+      "ctaBackground": "rgb(16, 23, 17)",
+      "ctaZ": "5",
+      "labelClearance": 42,
+      "overhang": 58
+    },
+    "scrollWidth": 710,
+    "title": "Your money. Within reach. | ZebraWallet",
+    "url": "http://127.0.0.1:3100/",
+    "width": 720
+  },
+  {
+    "buttons": [
+      {
+        "fontSize": "13px",
+        "height": 44,
+        "label": "",
+        "radius": "4px"
+      },
+      {
+        "fontSize": "14px",
+        "height": 60.375,
+        "label": "Get started",
+        "radius": "4px"
+      },
+      {
+        "fontSize": "14px",
+        "height": 60.375,
+        "label": "See how it works",
+        "radius": "4px"
+      },
+      {
+        "fontSize": "14px",
+        "height": 48,
+        "label": "Meet ZebraWallet",
+        "radius": "0px"
+      },
+      {
+        "fontSize": "14px",
+        "height": 48,
+        "label": "Become an agent",
+        "radius": "4px"
+      }
+    ],
+    "canonical": "https://zebrawallet.org/",
+    "h1Count": 1,
+    "images": [
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "Feature phone displaying the ZebraWallet app with Send money, Pay bills and Buy airtime",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "Close-up of a feature phone beside the yellow ZebraWallet emblem",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative Nigerian merchant using a feature phone in his shop",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      }
+    ],
+    "overflow": false,
+    "phone": {
+      "buttonsOverlapPhone": [
+        true,
+        true
+      ],
+      "ctaBackground": "rgb(16, 23, 17)",
+      "ctaZ": "5",
+      "labelClearance": 42,
+      "overhang": 58
+    },
+    "scrollWidth": 310,
+    "title": "Your money. Within reach. | ZebraWallet",
+    "url": "http://127.0.0.1:3100/",
+    "width": 320
+  },
+  {
+    "buttons": [
+      {
+        "fontSize": "13px",
+        "height": 44,
+        "label": "",
+        "radius": "4px"
+      },
+      {
+        "fontSize": "14px",
+        "height": 48,
+        "label": "Get started",
+        "radius": "4px"
+      },
+      {
+        "fontSize": "14px",
+        "height": 48,
+        "label": "See how it works",
+        "radius": "4px"
+      },
+      {
+        "fontSize": "14px",
+        "height": 48,
+        "label": "Meet ZebraWallet",
+        "radius": "0px"
+      },
+      {
+        "fontSize": "14px",
+        "height": 48,
+        "label": "Become an agent",
+        "radius": "4px"
+      }
+    ],
+    "canonical": "https://zebrawallet.org/",
+    "h1Count": 1,
+    "images": [
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "Feature phone displaying the ZebraWallet app with Send money, Pay bills and Buy airtime",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "Close-up of a feature phone beside the yellow ZebraWallet emblem",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative Nigerian merchant using a feature phone in his shop",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      }
+    ],
+    "overflow": false,
+    "phone": {
+      "buttonsOverlapPhone": [
+        true,
+        true
+      ],
+      "ctaBackground": "rgb(16, 23, 17)",
+      "ctaZ": "5",
+      "labelClearance": 42,
+      "overhang": 58
+    },
+    "scrollWidth": 380,
+    "title": "Your money. Within reach. | ZebraWallet",
+    "url": "http://127.0.0.1:3100/",
+    "width": 390,
+    "copyClearance": 73.96875,
+    "phase": "final"
+  },
+  {
+    "buttons": [
+      {
+        "fontSize": "13px",
+        "height": 44,
+        "label": "",
+        "radius": "4px"
+      },
+      {
+        "fontSize": "14px",
+        "height": 48,
+        "label": "Get started",
+        "radius": "4px"
+      },
+      {
+        "fontSize": "14px",
+        "height": 48,
+        "label": "See how it works",
+        "radius": "4px"
+      },
+      {
+        "fontSize": "14px",
+        "height": 48,
+        "label": "Meet ZebraWallet",
+        "radius": "0px"
+      },
+      {
+        "fontSize": "14px",
+        "height": 48,
+        "label": "Become an agent",
+        "radius": "4px"
+      }
+    ],
+    "canonical": "https://zebrawallet.org/",
+    "h1Count": 1,
+    "images": [
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "Feature phone displaying the ZebraWallet app with Send money, Pay bills and Buy airtime",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "Close-up of a feature phone beside the yellow ZebraWallet emblem",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative Nigerian merchant using a feature phone in his shop",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      }
+    ],
+    "overflow": false,
+    "phone": {
+      "buttonsOverlapPhone": [
+        true,
+        true
+      ],
+      "ctaBackground": "rgb(16, 23, 17)",
+      "ctaZ": "5",
+      "labelClearance": 42,
+      "overhang": 58
+    },
+    "scrollWidth": 710,
+    "title": "Your money. Within reach. | ZebraWallet",
+    "url": "http://127.0.0.1:3100/",
+    "width": 720,
+    "copyClearance": 53.28125,
+    "phase": "final"
+  },
+  {
+    "buttons": [
+      {
+        "fontSize": "13px",
+        "height": 44,
+        "label": "",
+        "radius": "4px"
+      },
+      {
+        "fontSize": "14px",
+        "height": 60.375,
+        "label": "Get started",
+        "radius": "4px"
+      },
+      {
+        "fontSize": "14px",
+        "height": 60.375,
+        "label": "See how it works",
+        "radius": "4px"
+      },
+      {
+        "fontSize": "14px",
+        "height": 48,
+        "label": "Meet ZebraWallet",
+        "radius": "0px"
+      },
+      {
+        "fontSize": "14px",
+        "height": 48,
+        "label": "Become an agent",
+        "radius": "4px"
+      }
+    ],
+    "canonical": "https://zebrawallet.org/",
+    "h1Count": 1,
+    "images": [
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "Feature phone displaying the ZebraWallet app with Send money, Pay bills and Buy airtime",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "Close-up of a feature phone beside the yellow ZebraWallet emblem",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative Nigerian merchant using a feature phone in his shop",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      }
+    ],
+    "overflow": false,
+    "phone": {
+      "buttonsOverlapPhone": [
+        true,
+        true
+      ],
+      "ctaBackground": "rgb(16, 23, 17)",
+      "ctaZ": "5",
+      "labelClearance": 42,
+      "overhang": 58
+    },
+    "scrollWidth": 310,
+    "title": "Your money. Within reach. | ZebraWallet",
+    "url": "http://127.0.0.1:3100/",
+    "width": 320,
+    "copyClearance": 44.90625,
+    "phase": "final"
+  },
+  {
+    "buttons": [
+      {
+        "fontSize": "13px",
+        "height": 44,
+        "label": "",
+        "radius": "4px"
+      },
+      {
+        "fontSize": "14px",
+        "height": 48,
+        "label": "Get started",
+        "radius": "4px"
+      },
+      {
+        "fontSize": "14px",
+        "height": 48,
+        "label": "See how it works",
+        "radius": "4px"
+      },
+      {
+        "fontSize": "14px",
+        "height": 48,
+        "label": "Meet ZebraWallet",
+        "radius": "0px"
+      },
+      {
+        "fontSize": "14px",
+        "height": 48,
+        "label": "Become an agent",
+        "radius": "4px"
+      }
+    ],
+    "canonical": "https://zebrawallet.org/",
+    "h1Count": 1,
+    "images": [
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "Feature phone displaying the ZebraWallet app with Send money, Pay bills and Buy airtime",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "Close-up of a feature phone beside the yellow ZebraWallet emblem",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative Nigerian merchant using a feature phone in his shop",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      }
+    ],
+    "overflow": false,
+    "phone": {
+      "buttonsOverlapPhone": [
+        false,
+        false
+      ],
+      "ctaBackground": "rgba(0, 0, 0, 0)",
+      "ctaZ": "4",
+      "labelClearance": 32,
+      "overhang": 58
+    },
+    "scrollWidth": 758,
+    "title": "Your money. Within reach. | ZebraWallet",
+    "url": "http://127.0.0.1:3100/",
+    "width": 768,
+    "copyClearance": -286.140625,
+    "phase": "final"
+  },
+  {
+    "buttons": [
+      {
+        "fontSize": "13px",
+        "height": 44,
+        "label": "Sign in",
+        "radius": "0px"
+      },
+      {
+        "fontSize": "13px",
+        "height": 44,
+        "label": "Get started",
+        "radius": "4px"
+      },
+      {
+        "fontSize": "14px",
+        "height": 48,
+        "label": "Get started",
+        "radius": "4px"
+      },
+      {
+        "fontSize": "14px",
+        "height": 48,
+        "label": "See how it works",
+        "radius": "4px"
+      },
+      {
+        "fontSize": "14px",
+        "height": 48,
+        "label": "Meet ZebraWallet",
+        "radius": "0px"
+      },
+      {
+        "fontSize": "14px",
+        "height": 48,
+        "label": "Become an agent",
+        "radius": "4px"
+      }
+    ],
+    "canonical": "https://zebrawallet.org/",
+    "h1Count": 1,
+    "images": [
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "Feature phone displaying the ZebraWallet app with Send money, Pay bills and Buy airtime",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "Close-up of a feature phone beside the yellow ZebraWallet emblem",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative Nigerian merchant using a feature phone in his shop",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      }
+    ],
+    "overflow": false,
+    "phone": {
+      "buttonsOverlapPhone": [
+        false,
+        false
+      ],
+      "ctaBackground": "rgba(0, 0, 0, 0)",
+      "ctaZ": "4",
+      "labelClearance": 24,
+      "overhang": 78
+    },
+    "scrollWidth": 1430,
+    "title": "Your money. Within reach. | ZebraWallet",
+    "url": "http://127.0.0.1:3100/",
+    "width": 1440,
+    "copyClearance": -319.890625,
+    "phase": "final"
+  },
+  {
+    "buttons": [
+      {
+        "fontSize": "13px",
+        "height": 44,
+        "label": "",
+        "radius": "4px"
+      }
+    ],
+    "canonical": "https://zebrawallet.org/privacy-policy/",
+    "h1Count": 1,
+    "images": [
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      }
+    ],
+    "overflow": false,
+    "phone": null,
+    "scrollWidth": 710,
+    "title": "Privacy policy | ZebraWallet",
+    "url": "http://127.0.0.1:3100/privacy-policy/",
+    "width": 720
+  },
+  {
+    "buttons": [
+      {
+        "fontSize": "13px",
+        "height": 44,
+        "label": "",
+        "radius": "4px"
+      },
+      {
+        "fontSize": "14px",
+        "height": 48,
+        "label": "Send message",
+        "radius": "4px"
+      },
+      {
+        "fontSize": "14px",
+        "height": 48,
+        "label": "Sign me up",
+        "radius": "4px"
+      }
+    ],
+    "canonical": "https://zebrawallet.org/contact-us/",
+    "h1Count": 1,
+    "images": [
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      }
+    ],
+    "overflow": false,
+    "phone": null,
+    "scrollWidth": 710,
+    "title": "Contact us | ZebraWallet",
+    "url": "http://127.0.0.1:3100/contact-us/",
+    "width": 720
+  }
+]

@@ -1,0 +1,409 @@
+{
+  "terms-of-service": {
+    "blocks": [
+      {
+        "html": "\n\n\t\t\t\t\t\n\t\t\t\t\t\t\t<span class=\"wpr-advanced-text-preffix\">Platform</span>\n\t\t\t\n\t\t<span class=\"wpr-anim-text wpr-anim-text-type-zoom\" data-anim-duration=\"3000,2000\" data-anim-loop=\"\">\n\t\t\t<span class=\"wpr-anim-text-inner\">\n\t\t\t\t\t\t\t\t\t<b class=\"wpr-anim-text-visible\">Access</b>\n\t\t\t\t\t\t\t</span>\n\t\t\t\t\t</span>\n\n\t\t\t\t\t\t<span class=\"wpr-advanced-text-suffix\">Terms</span>\n\t\t\t\t\t\n\t\t",
+        "tag": "H3",
+        "text": "Platform\n\t\t\t\n\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\tAccess\n\t\t\t\t\t\t\t\n\t\t\t\t\t\n\n\t\t\t\t\t\tTerms"
+      },
+      {
+        "html": "\n\n\t\t\t\t\t\n\t\t\t\t\t\t\t<span class=\"wpr-advanced-text-preffix\">Terms</span>\n\t\t\t\n\t\t<span class=\"wpr-anim-text wpr-anim-text-type-zoom\" data-anim-duration=\"3000,2000\" data-anim-loop=\"\">\n\t\t\t<span class=\"wpr-anim-text-inner\">\n\t\t\t\t\t\t\t\t\t<b class=\"wpr-anim-text-visible\">of</b>\n\t\t\t\t\t\t\t</span>\n\t\t\t\t\t</span>\n\n\t\t\t\t\t\t<span class=\"wpr-advanced-text-suffix\">Service</span>\n\t\t\t\t\t\n\t\t",
+        "tag": "H3",
+        "text": "Terms\n\t\t\t\n\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\tof\n\t\t\t\t\t\t\t\n\t\t\t\t\t\n\n\t\t\t\t\t\tService"
+      },
+      {
+        "html": "Welcome to our website. If you continue to browse and use this website, you are agreeing to comply with and be bound by the following terms and conditions of use, which together with our privacy policy govern ZebraWallet.org’s relationship with you in relation to this website. If you disagree with any part of these terms and conditions, please do not use our website.",
+        "tag": "P",
+        "text": "Welcome to our website. If you continue to browse and use this website, you are agreeing to comply with and be bound by the following terms and conditions of use, which together with our privacy policy govern ZebraWallet.org’s relationship with you in relation to this website. If you disagree with any part of these terms and conditions, please do not use our website."
+      },
+      {
+        "html": "The term <strong>‘ZebraWallet’</strong> or <strong>‘us’</strong> or <strong>‘we’</strong> refers to the owner of the website whose registered office is located in Lagos, Nigeria. The term <strong>‘you’</strong> refers to the user or viewer of our website.",
+        "tag": "P",
+        "text": "The term ‘ZebraWallet’ or ‘us’ or ‘we’ refers to the owner of the website whose registered office is located in Lagos, Nigeria. The term ‘you’ refers to the user or viewer of our website."
+      },
+      {
+        "html": "Website Usage Terms",
+        "tag": "H4",
+        "text": "Website Usage Terms"
+      },
+      {
+        "html": "The content of the pages of this website is for your general information and use only. It is subject to change without notice.",
+        "tag": "LI",
+        "text": "The content of the pages of this website is for your general information and use only. It is subject to change without notice."
+      },
+      {
+        "html": "This website uses cookies to monitor browsing preferences. If you do allow cookies to be used, the following personal information may be stored by us for use by third parties.",
+        "tag": "LI",
+        "text": "This website uses cookies to monitor browsing preferences. If you do allow cookies to be used, the following personal information may be stored by us for use by third parties."
+      },
+      {
+        "html": "Neither we nor any third parties provide any warranty or guarantee as to the accuracy, timeliness, performance, completeness or suitability of the information and materials found or offered on this website for any particular purpose. You acknowledge that such information and materials may contain inaccuracies or errors and we expressly exclude liability for any such inaccuracies or errors to the fullest extent permitted by law.",
+        "tag": "LI",
+        "text": "Neither we nor any third parties provide any warranty or guarantee as to the accuracy, timeliness, performance, completeness or suitability of the information and materials found or offered on this website for any particular purpose. You acknowledge that such information and materials may contain inaccuracies or errors and we expressly exclude liability for any such inaccuracies or errors to the fullest extent permitted by law."
+      },
+      {
+        "html": "Your use of any information or materials on this website is entirely at your own risk, for which we shall not be liable. It shall be your own responsibility to ensure that any products, services or information available through this website meet your specific requirements.",
+        "tag": "LI",
+        "text": "Your use of any information or materials on this website is entirely at your own risk, for which we shall not be liable. It shall be your own responsibility to ensure that any products, services or information available through this website meet your specific requirements."
+      },
+      {
+        "html": "This website contains material which is owned by or licensed to us. This material includes, but is not limited to, the design, layout, look, appearance and graphics. Reproduction is prohibited other than in accordance with the copyright notice, which forms part of these terms and conditions.",
+        "tag": "LI",
+        "text": "This website contains material which is owned by or licensed to us. This material includes, but is not limited to, the design, layout, look, appearance and graphics. Reproduction is prohibited other than in accordance with the copyright notice, which forms part of these terms and conditions."
+      },
+      {
+        "html": "All trademarks reproduced in this website which are not the property of, or licensed to, the operator are acknowledged on the website.",
+        "tag": "LI",
+        "text": "All trademarks reproduced in this website which are not the property of, or licensed to, the operator are acknowledged on the website."
+      },
+      {
+        "html": "Unauthorised use of this website may give rise to a claim for damages and/or be a criminal offence.",
+        "tag": "LI",
+        "text": "Unauthorised use of this website may give rise to a claim for damages and/or be a criminal offence."
+      },
+      {
+        "html": "From time to time this website may also include links to other websites. These links are provided for your convenience to provide further information. They do not signify that we endorse the website(s). We have no responsibility for the content of the linked website(s).",
+        "tag": "LI",
+        "text": "From time to time this website may also include links to other websites. These links are provided for your convenience to provide further information. They do not signify that we endorse the website(s). We have no responsibility for the content of the linked website(s)."
+      },
+      {
+        "html": "Governing Law",
+        "tag": "H4",
+        "text": "Governing Law"
+      }
+    ]
+  },
+  "account-deletion": {
+    "blocks": [
+      {
+        "html": "\n\n\t\t\t\t\t\n\t\t\t\n\t\t<span class=\"wpr-anim-text wpr-anim-text-type-zoom\" data-anim-duration=\"3000,2000\" data-anim-loop=\"\">\n\t\t\t<span class=\"wpr-anim-text-inner\">\n\t\t\t\t\t\t\t\t\t<b class=\"wpr-anim-text-visible\">Account</b>\n\t\t\t\t\t\t\t</span>\n\t\t\t\t\t</span>\n\n\t\t\t\t\t\t<span class=\"wpr-advanced-text-suffix\">Management</span>\n\t\t\t\t\t\n\t\t",
+        "tag": "H3",
+        "text": "Account\n\t\t\t\t\t\t\t\n\t\t\t\t\t\n\n\t\t\t\t\t\tManagement"
+      },
+      {
+        "html": "\n\n\t\t\t\t\t\n\t\t\t\t\t\t\t<span class=\"wpr-advanced-text-preffix\">Account</span>\n\t\t\t\n\t\t<span class=\"wpr-anim-text wpr-anim-text-type-zoom\" data-anim-duration=\"3000,2000\" data-anim-loop=\"\">\n\t\t\t<span class=\"wpr-anim-text-inner\">\n\t\t\t\t\t\t\t\t\t<b class=\"wpr-anim-text-visible\">Deletion</b>\n\t\t\t\t\t\t\t</span>\n\t\t\t\t\t</span>\n\n\t\t\t\t\t\t<span class=\"wpr-advanced-text-suffix\">Requests</span>\n\t\t\t\t\t\n\t\t",
+        "tag": "H3",
+        "text": "Account\n\t\t\t\n\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\tDeletion\n\t\t\t\t\t\t\t\n\t\t\t\t\t\n\n\t\t\t\t\t\tRequests"
+      },
+      {
+        "html": "Login Profile",
+        "tag": "H4",
+        "text": "Login Profile"
+      },
+      {
+        "html": "You can request to delete your login profile, which gives access via the mobile app.",
+        "tag": "P",
+        "text": "You can request to delete your login profile, which gives access via the mobile app."
+      },
+      {
+        "html": "Monetary Accounts",
+        "tag": "H4",
+        "text": "Monetary Accounts"
+      },
+      {
+        "html": "You can also request to close any financial accounts you have with us (stored in the ZebraWallet system). Please be aware that:",
+        "tag": "P",
+        "text": "You can also request to close any financial accounts you have with us (stored in the ZebraWallet system). Please be aware that:"
+      },
+      {
+        "html": "In order to close a financial account, there needs to be a zero balance.",
+        "tag": "LI",
+        "text": "In order to close a financial account, there needs to be a zero balance."
+      },
+      {
+        "html": "Financial account closure is permanent.",
+        "tag": "LI",
+        "text": "Financial account closure is permanent."
+      },
+      {
+        "html": "We are legally obligated to retain associated personal identification and transaction information for 5 years afterwards, in case of financial disputes and legal investigations.",
+        "tag": "LI",
+        "text": "We are legally obligated to retain associated personal identification and transaction information for 5 years afterwards, in case of financial disputes and legal investigations."
+      },
+      {
+        "html": "Making A Request",
+        "tag": "H4",
+        "text": "Making A Request"
+      },
+      {
+        "html": "Any requests can be made by email to: <strong>info@zebrawallet.org</strong>",
+        "tag": "P",
+        "text": "Any requests can be made by email to: info@zebrawallet.org"
+      },
+      {
+        "html": "App Recommendations",
+        "tag": "H4",
+        "text": "App Recommendations"
+      },
+      {
+        "html": "We recommend keeping the mobile app installed until after all other requests are fulfilled, as the app makes identity verification simpler.",
+        "tag": "LI",
+        "text": "We recommend keeping the mobile app installed until after all other requests are fulfilled, as the app makes identity verification simpler."
+      },
+      {
+        "html": "Uninstalling the mobile app will remove any app data that is stored on the phone.",
+        "tag": "LI",
+        "text": "Uninstalling the mobile app will remove any app data that is stored on the phone."
+      }
+    ]
+  },
+  "privacy-policy": {
+    "blocks": [
+      {
+        "html": "\n\n\t\t\t\t\t\n\t\t\t\n\t\t<span class=\"wpr-anim-text wpr-anim-text-type-zoom\" data-anim-duration=\"3000,2000\" data-anim-loop=\"\">\n\t\t\t<span class=\"wpr-anim-text-inner\">\n\t\t\t\t\t\t\t\t\t<b class=\"wpr-anim-text-visible\">Data</b>\n\t\t\t\t\t\t\t</span>\n\t\t\t\t\t</span>\n\n\t\t\t\t\t\t<span class=\"wpr-advanced-text-suffix\">Secured</span>\n\t\t\t\t\t\n\t\t",
+        "tag": "H3",
+        "text": "Data\n\t\t\t\t\t\t\t\n\t\t\t\t\t\n\n\t\t\t\t\t\tSecured"
+      },
+      {
+        "html": "\n\n\t\t\t\t\t\n\t\t\t\n\t\t<span class=\"wpr-anim-text wpr-anim-text-type-zoom\" data-anim-duration=\"3000,2000\" data-anim-loop=\"\">\n\t\t\t<span class=\"wpr-anim-text-inner\">\n\t\t\t\t\t\t\t\t\t<b class=\"wpr-anim-text-visible\">Privacy</b>\n\t\t\t\t\t\t\t</span>\n\t\t\t\t\t</span>\n\n\t\t\t\t\t\t<span class=\"wpr-advanced-text-suffix\">Policy</span>\n\t\t\t\t\t\n\t\t",
+        "tag": "H3",
+        "text": "Privacy\n\t\t\t\t\t\t\t\n\t\t\t\t\t\n\n\t\t\t\t\t\tPolicy"
+      },
+      {
+        "html": "This Privacy Policy outlines how Zebrawallet.org collects, uses, and protects any personal information you provide when using our website.",
+        "tag": "P",
+        "text": "This Privacy Policy outlines how Zebrawallet.org collects, uses, and protects any personal information you provide when using our website."
+      },
+      {
+        "html": "Our Commitment to Your Privacy",
+        "tag": "H4",
+        "text": "Our Commitment to Your Privacy"
+      },
+      {
+        "html": "ZebraWallet is dedicated to safeguarding your privacy. If we request identifiable information while you use our site, you can be confident it will be handled in accordance with this policy.",
+        "tag": "P",
+        "text": "ZebraWallet is dedicated to safeguarding your privacy. If we request identifiable information while you use our site, you can be confident it will be handled in accordance with this policy."
+      },
+      {
+        "html": "We may update this Privacy Policy occasionally. Please check this page regularly to stay informed of any changes. This version is effective as of January 3, 2023.",
+        "tag": "P",
+        "text": "We may update this Privacy Policy occasionally. Please check this page regularly to stay informed of any changes. This version is effective as of January 3, 2023."
+      },
+      {
+        "html": "Information We May Collect",
+        "tag": "H4",
+        "text": "Information We May Collect"
+      },
+      {
+        "html": "Name and job title",
+        "tag": "LI",
+        "text": "Name and job title"
+      },
+      {
+        "html": "Contact details such as email address",
+        "tag": "LI",
+        "text": "Contact details such as email address"
+      },
+      {
+        "html": "Demographic data including postal code, preferences, and interests",
+        "tag": "LI",
+        "text": "Demographic data including postal code, preferences, and interests"
+      },
+      {
+        "html": "Other information relevant to surveys or promotional offers",
+        "tag": "LI",
+        "text": "Other information relevant to surveys or promotional offers"
+      },
+      {
+        "html": "How We Use Your Information",
+        "tag": "H4",
+        "text": "How We Use Your Information"
+      },
+      {
+        "html": "To better understand your needs and improve our services",
+        "tag": "LI",
+        "text": "To better understand your needs and improve our services"
+      },
+      {
+        "html": "Internal record keeping",
+        "tag": "LI",
+        "text": "Internal record keeping"
+      },
+      {
+        "html": "Enhancing our products and services",
+        "tag": "LI",
+        "text": "Enhancing our products and services"
+      },
+      {
+        "html": "Sending promotional emails about new features, special offers, or updates",
+        "tag": "LI",
+        "text": "Sending promotional emails about new features, special offers, or updates"
+      },
+      {
+        "html": "Contacting you for market research via email, phone, or mail",
+        "tag": "LI",
+        "text": "Contacting you for market research via email, phone, or mail"
+      },
+      {
+        "html": "Customizing the website based on your interests",
+        "tag": "LI",
+        "text": "Customizing the website based on your interests"
+      },
+      {
+        "html": "Contact Details for Transactions",
+        "tag": "H4",
+        "text": "Contact Details for Transactions"
+      },
+      {
+        "html": "To process your transactions, we may temporarily use the phone number and, in some cases, your name. This helps us locate the correct account and complete your transfer securely.",
+        "tag": "P",
+        "text": "To process your transactions, we may temporarily use the phone number and, in some cases, your name. This helps us locate the correct account and complete your transfer securely."
+      },
+      {
+        "html": "Images and Documents",
+        "tag": "H4",
+        "text": "Images and Documents"
+      },
+      {
+        "html": "<strong>KYC documents:</strong> We collect and store identification documents you submit, in compliance with fraud prevention regulations.",
+        "tag": "LI",
+        "text": "KYC documents: We collect and store identification documents you submit, in compliance with fraud prevention regulations."
+      },
+      {
+        "html": "<strong>Profile images:</strong> If you upload a profile photo, we may store and display it to help you visually identify your account.",
+        "tag": "LI",
+        "text": "Profile images: If you upload a profile photo, we may store and display it to help you visually identify your account."
+      },
+      {
+        "html": "Security Measures",
+        "tag": "H4",
+        "text": "Security Measures"
+      },
+      {
+        "html": "We have implemented appropriate physical, electronic, and managerial procedures to protect your information from unauthorized access or disclosure.",
+        "tag": "P",
+        "text": "We have implemented appropriate physical, electronic, and managerial procedures to protect your information from unauthorized access or disclosure."
+      },
+      {
+        "html": "External Links",
+        "tag": "H4",
+        "text": "External Links"
+      },
+      {
+        "html": "Our website may contain links to other websites. Once you leave ZebraWallet.com, we are not responsible for the privacy practices of those external sites. Please review their privacy policies before sharing any personal information.",
+        "tag": "P",
+        "text": "Our website may contain links to other websites. Once you leave ZebraWallet.com, we are not responsible for the privacy practices of those external sites. Please review their privacy policies before sharing any personal information."
+      },
+      {
+        "html": "Your Data Protection Rights",
+        "tag": "H4",
+        "text": "Your Data Protection Rights"
+      },
+      {
+        "html": "ZebraWallet ensures you have full control over your personal data. You are entitled to:",
+        "tag": "P",
+        "text": "ZebraWallet ensures you have full control over your personal data. You are entitled to:"
+      },
+      {
+        "html": "<strong>The right to access:</strong> You can request copies of your personal data. A small fee may apply.",
+        "tag": "LI",
+        "text": "The right to access: You can request copies of your personal data. A small fee may apply."
+      },
+      {
+        "html": "<strong>The right to rectification:</strong> You can ask us to correct inaccurate or incomplete data.",
+        "tag": "LI",
+        "text": "The right to rectification: You can ask us to correct inaccurate or incomplete data."
+      },
+      {
+        "html": "<strong>The right to erasure:</strong> You can request deletion of your personal data under certain conditions.",
+        "tag": "LI",
+        "text": "The right to erasure: You can request deletion of your personal data under certain conditions."
+      },
+      {
+        "html": "<strong>The right to restrict processing:</strong> You can ask us to limit how we process your data under specific circumstances.",
+        "tag": "LI",
+        "text": "The right to restrict processing: You can ask us to limit how we process your data under specific circumstances."
+      },
+      {
+        "html": "<strong>The right to object to processing:</strong> You can object to our processing of your personal data.",
+        "tag": "LI",
+        "text": "The right to object to processing: You can object to our processing of your personal data."
+      },
+      {
+        "html": "<strong>The right to data portability:</strong> You can request that we transfer your data to another organization or directly to you, under certain conditions.",
+        "tag": "LI",
+        "text": "The right to data portability: You can request that we transfer your data to another organization or directly to you, under certain conditions."
+      },
+      {
+        "html": "We will respond to your request within one month.",
+        "tag": "P",
+        "text": "We will respond to your request within one month."
+      },
+      {
+        "html": "To exercise any of these rights, please contact us:",
+        "tag": "P",
+        "text": "To exercise any of these rights, please contact us:"
+      },
+      {
+        "html": "Call us at: 0807 881 0668",
+        "tag": "LI",
+        "text": "Call us at: 0807 881 0668"
+      },
+      {
+        "html": "Email us at: info@zebrawallet.org",
+        "tag": "LI",
+        "text": "Email us at: info@zebrawallet.org"
+      },
+      {
+        "html": "Cookies and Tracking Technologies",
+        "tag": "H4",
+        "text": "Cookies and Tracking Technologies"
+      },
+      {
+        "html": "Cookies are small text files placed on your device to help us understand how visitors use our site. For more information, visit <a href=\"https://www.allaboutcookies.org\">allaboutcookies.org</a>.",
+        "tag": "P",
+        "text": "Cookies are small text files placed on your device to help us understand how visitors use our site. For more information, visit allaboutcookies.org."
+      },
+      {
+        "html": "How We Use Cookies",
+        "tag": "H4",
+        "text": "How We Use Cookies"
+      },
+      {
+        "html": "Analyze website usage",
+        "tag": "LI",
+        "text": "Analyze website usage"
+      },
+      {
+        "html": "Improve user experience",
+        "tag": "LI",
+        "text": "Improve user experience"
+      },
+      {
+        "html": "Remember your preferences and location",
+        "tag": "LI",
+        "text": "Remember your preferences and location"
+      },
+      {
+        "html": "Support advertising and marketing efforts",
+        "tag": "LI",
+        "text": "Support advertising and marketing efforts"
+      },
+      {
+        "html": "Types of Cookies We Use",
+        "tag": "H4",
+        "text": "Types of Cookies We Use"
+      },
+      {
+        "html": "<strong>Functionality cookies:</strong> These help us remember your settings, such as language and location.",
+        "tag": "LI",
+        "text": "Functionality cookies: These help us remember your settings, such as language and location."
+      },
+      {
+        "html": "<strong>Advertising cookies:</strong> These track your browsing behavior to show relevant ads and may share limited data with advertising partners.",
+        "tag": "LI",
+        "text": "Advertising cookies: These track your browsing behavior to show relevant ads and may share limited data with advertising partners."
+      },
+      {
+        "html": "Managing Cookies",
+        "tag": "H4",
+        "text": "Managing Cookies"
+      },
+      {
+        "html": "You can set your browser to decline or delete cookies. However, some features of our website may not function properly without them.",
+        "tag": "P",
+        "text": "You can set your browser to decline or delete cookies. However, some features of our website may not function properly without them."
+      }
+    ]
+  }
+}

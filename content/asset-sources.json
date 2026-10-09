@@ -1,0 +1,37 @@
+{
+  "captured": "2026-10-06",
+  "leaders": [
+    [
+      "mohammed-santuraki",
+      "https://i0.wp.com/zebrawallet.org/wp-content/uploads/2025/08/CCCOO-1.png?fit=1056%2C873&ssl=1"
+    ],
+    [
+      "abdulmumin-ibrahim",
+      "https://i0.wp.com/zebrawallet.org/wp-content/uploads/2025/07/EDT3-1.jpg?fit=1056%2C873&ssl=1"
+    ],
+    [
+      "isa-aliyushata",
+      "https://i0.wp.com/zebrawallet.org/wp-content/uploads/2025/07/CEO1.png?fit=1056%2C873&ssl=1"
+    ],
+    [
+      "andrew-edoja",
+      "https://i0.wp.com/zebrawallet.org/wp-content/uploads/2025/07/CCCOO.png?fit=1056%2C873&ssl=1"
+    ]
+  ],
+  "font": {
+    "css": "https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap",
+    "fontUrl": "https://fonts.gstatic.com/s/manrope/v20/xn7gYHE41ni1AdIRggexSg.woff2",
+    "license": "SIL Open Font License 1.1",
+    "licenseFile": "fonts/OFL.txt"
+  },
+  "logo": "https://zebrawallet.org/wp-content/uploads/2025/07/Zebra-Wallet-Logo_H-200-x-W-354-dark.png",
+  "generated": {
+    "zebra-yellow": "exec-a8794e7c-1751-4092-a0af-cfcf0f0c1d9b.png",
+    "banking-detail": "exec-8bb44ca4-5da2-4bc0-940a-69b8ea24bd67.png",
+    "hero-phone-original": "exec-722c9012-86e3-41c9-a82e-48a5d813057f.png",
+    "hero-phone-cutout": "exec-a37ea0ca-b93f-47b6-9e94-360c58657497.png",
+    "merchant": "exec-eede5884-ca80-4f9a-90fa-3dd55fef7e82.png",
+    "inclusion": "exec-7dc4eeb6-2df8-4fdc-bf6d-9862cf154a06.png"
+  },
+  "variants": "WebP encoding and resolution variants only; generated masters retained."
+}

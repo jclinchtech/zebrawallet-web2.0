@@ -1,0 +1,50 @@
+[
+  {
+    "state": "live",
+    "animation": "hero-phone-float",
+    "mode": "paused",
+    "playState": "paused",
+    "translate": "0px",
+    "visibility": "visible"
+  },
+  {
+    "state": "simulated-hidden-before",
+    "animation": "hero-phone-float",
+    "mode": "paused",
+    "playState": "paused",
+    "translate": "0px",
+    "visibility": "visible"
+  },
+  {
+    "state": "simulated-hidden-after",
+    "animation": "hero-phone-float",
+    "mode": "paused",
+    "playState": "paused",
+    "translate": "0px",
+    "visibility": "visible"
+  },
+  {
+    "state": "resumed",
+    "animation": "hero-phone-float",
+    "mode": "running",
+    "playState": "running",
+    "translate": "0px -1.6342px",
+    "visibility": "visible"
+  },
+  {
+    "state": "simulated-reduced",
+    "animation": "none",
+    "mode": "static",
+    "playState": "running",
+    "translate": "none",
+    "visibility": "visible"
+  },
+  {
+    "state": "static-fallback",
+    "animation": "none",
+    "mode": "static",
+    "playState": "running",
+    "translate": "none",
+    "visibility": "visible"
+  }
+]

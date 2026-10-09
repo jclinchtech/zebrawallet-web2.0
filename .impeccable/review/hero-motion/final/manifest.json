@@ -1,0 +1,468 @@
+[
+  {
+    "file": "about-1440.jpg",
+    "sha256": "2bf321cf1af643dd671ef6db59541227c2ff12f1152ced0f84fe31d936e281d2",
+    "bytes": 336662,
+    "dimensions": [
+      1430,
+      3210
+    ]
+  },
+  {
+    "file": "about-390.jpg",
+    "sha256": "b162b1223c294d8e0dc855eb0130b3599ffd2a8d313d4ff3ab1e9f4841f3437d",
+    "bytes": 215951,
+    "dimensions": [
+      380,
+      4254
+    ]
+  },
+  {
+    "file": "contact-1440.jpg",
+    "sha256": "086341f1f959b46b53f1472636e02fd95b68e1eebda9842cc634bb9f2f1e97cd",
+    "bytes": 144153,
+    "dimensions": [
+      1430,
+      2111
+    ]
+  },
+  {
+    "file": "contact-390.jpg",
+    "sha256": "1afdb84cc33336de870f449f16b5ab9ce042b5b191261ce659780febc38c1e4f",
+    "bytes": 104932,
+    "dimensions": [
+      380,
+      2757
+    ]
+  },
+  {
+    "file": "deletion-1440.jpg",
+    "sha256": "505e2d5e6e601e19e146f7451cbf88c542cc184a074f64f6682818bc185b144d",
+    "bytes": 120174,
+    "dimensions": [
+      1430,
+      1395
+    ]
+  },
+  {
+    "file": "deletion-390.jpg",
+    "sha256": "ad6290a3917ade0a755cb03a462d48dc4b66243109e99465c77e386afca1da19",
+    "bytes": 98381,
+    "dimensions": [
+      380,
+      1925
+    ]
+  },
+  {
+    "file": "extreme-1440-0.jpg",
+    "sha256": "47fe6e286c951aa9879ea407901a4753138da611cc251507f24ec57a09ba051b",
+    "bytes": 238149,
+    "dimensions": [
+      1430,
+      1873
+    ]
+  },
+  {
+    "file": "extreme-1440-1.5.jpg",
+    "sha256": "18e498bd3a4deb21be3442de2dccb25bfe5a4c12781c6898975a5b809380c873",
+    "bytes": 238459,
+    "dimensions": [
+      1430,
+      1873
+    ]
+  },
+  {
+    "file": "extreme-1440-2.jpg",
+    "sha256": "4639f2907a59d5a9c2fefbcaf225ecb58e1233cdb9db3297cd79a0dac013530a",
+    "bytes": 236999,
+    "dimensions": [
+      1430,
+      1873
+    ]
+  },
+  {
+    "file": "extreme-1440-4.5.jpg",
+    "sha256": "88eaf971e61c438a4b062e9bc898a38554fa0129b55be48e8da437e4e2c11c4d",
+    "bytes": 238251,
+    "dimensions": [
+      1430,
+      1873
+    ]
+  },
+  {
+    "file": "extreme-1440-6.jpg",
+    "sha256": "8dd0cdda538c640069c5c57bb38755e0e495778868b855271fa6e38453d07160",
+    "bytes": 238724,
+    "dimensions": [
+      1430,
+      1873
+    ]
+  },
+  {
+    "file": "extreme-320-0.jpg",
+    "sha256": "e3d6a91fdbfc9b11eaad20503391e1b461bfbfd63d5f23d6c652e24391148642",
+    "bytes": 141477,
+    "dimensions": [
+      310,
+      2989
+    ]
+  },
+  {
+    "file": "extreme-320-1.5.jpg",
+    "sha256": "0eb2ce1207802bd164cd1076caeb04b9ddb28134f2fa6c1b324f7b4b5d613daa",
+    "bytes": 141783,
+    "dimensions": [
+      310,
+      2989
+    ]
+  },
+  {
+    "file": "extreme-320-2.jpg",
+    "sha256": "969fe1f2d10bc702536ddda30ca635aec32899690a5b0fdcf2ad882fbee69dc3",
+    "bytes": 142030,
+    "dimensions": [
+      310,
+      2989
+    ]
+  },
+  {
+    "file": "extreme-320-4.5.jpg",
+    "sha256": "dac243fecc8457a57a543d8f2360f3cbb51cbeb76ae78a79e70dffc546c238b8",
+    "bytes": 142261,
+    "dimensions": [
+      310,
+      2989
+    ]
+  },
+  {
+    "file": "extreme-320-6.jpg",
+    "sha256": "f3f3d2f4d1044efa6903396ada3b2dc61a4f0c8bd57906010a1aaf61f663e7ef",
+    "bytes": 141926,
+    "dimensions": [
+      310,
+      2989
+    ]
+  },
+  {
+    "file": "extreme-390-0.jpg",
+    "sha256": "c400ed965895fdcba26d0a82c106097378036abf6464f0996293857a08919320",
+    "bytes": 150006,
+    "dimensions": [
+      380,
+      2890
+    ]
+  },
+  {
+    "file": "extreme-390-1.5.jpg",
+    "sha256": "81c3e873db105974942c8522e95e9bb3fd5ac0aa99b386f880f7da03caee4222",
+    "bytes": 150403,
+    "dimensions": [
+      380,
+      2890
+    ]
+  },
+  {
+    "file": "extreme-390-2.jpg",
+    "sha256": "0e10fcef1dd7f6874b895b14c81b263e93a791a1df2afbdc6c9f65b785c16dbb",
+    "bytes": 150424,
+    "dimensions": [
+      380,
+      2890
+    ]
+  },
+  {
+    "file": "extreme-390-4.5.jpg",
+    "sha256": "064064b8cb050523736e65bae013f593481e64b06981e086d2c869bf305f02ed",
+    "bytes": 150311,
+    "dimensions": [
+      380,
+      2890
+    ]
+  },
+  {
+    "file": "extreme-390-6.jpg",
+    "sha256": "10041a98022e6c46e4b7a8d7de80aca519bdd53fe7fd598160482b91f217a027",
+    "bytes": 150431,
+    "dimensions": [
+      380,
+      2890
+    ]
+  },
+  {
+    "file": "extreme-720-0.jpg",
+    "sha256": "a4d0c7ca9a4f24bfb7a7478ac9f81b6d649b12f634ec68912d23384c4d82517b",
+    "bytes": 188745,
+    "dimensions": [
+      710,
+      2848
+    ]
+  },
+  {
+    "file": "extreme-720-1.5.jpg",
+    "sha256": "994903ddae82c995e61f72eddf895a82c56580eec55e69d81bca2586cef6d2f6",
+    "bytes": 188941,
+    "dimensions": [
+      710,
+      2848
+    ]
+  },
+  {
+    "file": "extreme-720-2.jpg",
+    "sha256": "3ca1d88265a9ad0ce5826544c2db8b6cc737cad9fbf6bf8e11c21094f4af512a",
+    "bytes": 188904,
+    "dimensions": [
+      710,
+      2848
+    ]
+  },
+  {
+    "file": "extreme-720-4.5.jpg",
+    "sha256": "453cb99201c4721c2ed8ef644a70987131dcca12242436e4571d08f681b2fef3",
+    "bytes": 189310,
+    "dimensions": [
+      710,
+      2848
+    ]
+  },
+  {
+    "file": "extreme-720-6.jpg",
+    "sha256": "847222720d907eb507258b7ee36e178d338c3be31757192dc0ebdb3de9705572",
+    "bytes": 189131,
+    "dimensions": [
+      710,
+      2848
+    ]
+  },
+  {
+    "file": "extreme-768-0.jpg",
+    "sha256": "05b6258ef0143b8a1390c843b046497dfe5ba499bb5aaa12d827b9bae63e8041",
+    "bytes": 167682,
+    "dimensions": [
+      758,
+      1851
+    ]
+  },
+  {
+    "file": "extreme-768-1.5.jpg",
+    "sha256": "78ec4803e28a1414dd936c59f18530eeb614a05752f79a5c45a54b914c97845e",
+    "bytes": 167858,
+    "dimensions": [
+      758,
+      1851
+    ]
+  },
+  {
+    "file": "extreme-768-2.jpg",
+    "sha256": "2589dc0e43a137aa2b0f91bafaa5f7fe98843e1539389c57bdd0e1e4feda7f06",
+    "bytes": 166587,
+    "dimensions": [
+      758,
+      1851
+    ]
+  },
+  {
+    "file": "extreme-768-4.5.jpg",
+    "sha256": "987a4ca638be264854c5e85f489d4c1cfece4fab936019719a214dd678dbf80a",
+    "bytes": 167677,
+    "dimensions": [
+      758,
+      1851
+    ]
+  },
+  {
+    "file": "extreme-768-6.jpg",
+    "sha256": "336a41b0146ec92fa5ffd161909d4edbaf6de5408c2cebdbbcd865798c7ab886",
+    "bytes": 167972,
+    "dimensions": [
+      758,
+      1851
+    ]
+  },
+  {
+    "file": "extreme-geometry.json",
+    "sha256": "727eeaf145acabff55267878628741e3d3bd4dda4573aa35d71d15872a1d0c74",
+    "bytes": 32104
+  },
+  {
+    "file": "footer-reduce-motion.jpg",
+    "sha256": "3ec72e12183889e58df8927b51fd2149e2df1dbcc5eaaaac21b5757bdadf0c2e",
+    "bytes": 38467,
+    "dimensions": [
+      380,
+      822
+    ]
+  },
+  {
+    "file": "hero-1440.jpg",
+    "sha256": "c81f7bddc5a945e07b3713286e9736899017b553c3c2ebd397e6e357749e5fc6",
+    "bytes": 114700,
+    "dimensions": [
+      1440,
+      900
+    ]
+  },
+  {
+    "file": "hero-320.jpg",
+    "sha256": "a816b00c7fd851366d1a20e476bd9b0740b4a018f930eeb9d9b03b6eb0be7978",
+    "bytes": 50648,
+    "dimensions": [
+      320,
+      938
+    ]
+  },
+  {
+    "file": "hero-390.jpg",
+    "sha256": "debab7c77910285f3ef8e0b94804936ccb08559e9c8ac507efe755bde7378f9e",
+    "bytes": 54888,
+    "dimensions": [
+      390,
+      938
+    ]
+  },
+  {
+    "file": "hero-720.jpg",
+    "sha256": "a83487af8dbdc9f01ead77f95e2f4afc6f57e18a396268024171e868c960b0a7",
+    "bytes": 68076,
+    "dimensions": [
+      720,
+      938
+    ]
+  },
+  {
+    "file": "hero-768.jpg",
+    "sha256": "d3853cbe6b0acdf23e6a9623b7c104eec9bd164851cb6a8d958f841c207bcfb8",
+    "bytes": 81372,
+    "dimensions": [
+      768,
+      900
+    ]
+  },
+  {
+    "file": "hero-loop.gif",
+    "sha256": "c9f5fd05f76f308a00f35bed95541b5cd6db1325f5d65e271f6981ff184b9252",
+    "bytes": 6716223
+  },
+  {
+    "file": "home-1440.jpg",
+    "sha256": "827d101876433c3f1058d8f924037adcadae0f762195f5e61df16f29501d75c5",
+    "bytes": 224393,
+    "dimensions": [
+      1430,
+      1597
+    ]
+  },
+  {
+    "file": "home-320.jpg",
+    "sha256": "66f3ff6ba326df678363ff30b1566ad094174bbcca43fa38296abeec7546c0ca",
+    "bytes": 131230,
+    "dimensions": [
+      310,
+      2810
+    ]
+  },
+  {
+    "file": "home-390.jpg",
+    "sha256": "f5d916d81a609bfa78de73e98943bd6ee8233f276353f8f55c763b3529385f3d",
+    "bytes": 139149,
+    "dimensions": [
+      380,
+      2711
+    ]
+  },
+  {
+    "file": "home-720.jpg",
+    "sha256": "842d91ea6683ced46e64c290764666c67bcde738b73b7b25e6511d93166d96c8",
+    "bytes": 176829,
+    "dimensions": [
+      710,
+      2669
+    ]
+  },
+  {
+    "file": "home-768.jpg",
+    "sha256": "c6b99bbfad5defa72b9ae1ef032c9ce6da6ef2aac46939d228a082c12a727910",
+    "bytes": 154404,
+    "dimensions": [
+      758,
+      1609
+    ]
+  },
+  {
+    "file": "motion-runtime-checks.json",
+    "sha256": "67cafb03373669e1cef496d1070825fea377c9adbfa7cdd7e28302cb4066a897",
+    "bytes": 1151
+  },
+  {
+    "file": "motion-states.json",
+    "sha256": "66b0b97074de1db5c7097b3bfc454d938277734a637de03efbbc0f8832d368b8",
+    "bytes": 1066
+  },
+  {
+    "file": "privacy-1440.jpg",
+    "sha256": "39eb53786a9146262b4be88408f20555104cb5e7e49d5b8b252a3820fef883c2",
+    "bytes": 373343,
+    "dimensions": [
+      1430,
+      3892
+    ]
+  },
+  {
+    "file": "privacy-390.jpg",
+    "sha256": "3abb93026167491c2ad14ca95dfee2c6cd9be89c437b3fb191c63d6440f3603d",
+    "bytes": 322937,
+    "dimensions": [
+      380,
+      5610
+    ]
+  },
+  {
+    "file": "production-home-geometry.json",
+    "sha256": "aca0ef6e0ca163ca43352a9aa14ffd6a49254be5e41a8cf04ae4474100e239e9",
+    "bytes": 6642
+  },
+  {
+    "file": "simulated-hidden-1440.jpg",
+    "sha256": "4873a2b2862c8278c72b27474590449a639dbade46cfd6858e5f96f2323beae8",
+    "bytes": 238811,
+    "dimensions": [
+      1430,
+      1873
+    ]
+  },
+  {
+    "file": "simulated-reduced-1440.jpg",
+    "sha256": "d03e0737a534aa5a05f1eaa5ac55ebf7e07c173ca8d6ce7aac9ea42961fbc1c7",
+    "bytes": 240720,
+    "dimensions": [
+      1430,
+      1873
+    ]
+  },
+  {
+    "file": "static-fallback-1440.jpg",
+    "sha256": "8e70b97c984dd0c4176362c67f062600873ba36695040f4703b3ad0c07dde4da",
+    "bytes": 240744,
+    "dimensions": [
+      1430,
+      1873
+    ]
+  },
+  {
+    "file": "terms-1440.jpg",
+    "sha256": "55f58d8503ae4ee69f427a0f9231d39212a0b9956c7996ebb65535d7a1a1526e",
+    "bytes": 243413,
+    "dimensions": [
+      1430,
+      1887
+    ]
+  },
+  {
+    "file": "terms-390.jpg",
+    "sha256": "959d5d9ccba83402541deb04d0cd4298dd67de04d2173c37ce422fa760fc4650",
+    "bytes": 216815,
+    "dimensions": [
+      380,
+      3078
+    ]
+  }
+]

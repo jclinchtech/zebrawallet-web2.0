@@ -1,0 +1,2 @@
+import { ButtonLink } from "@/components/button";
+export default function NotFound(){return <section className="wrap not-found"><h1>This page is<br/>out of reach.</h1><p>We couldn’t find that page. Let’s get you back to ZebraWallet.</p><div className="not-found-actions"><ButtonLink href="/">Back to home</ButtonLink><ButtonLink href="/contact-us/" variant="secondary">Contact us</ButtonLink></div></section>;}

@@ -1,0 +1,347 @@
+[
+  {
+    "copy": {
+      "bottom": 329.21875,
+      "height": 210.21875,
+      "width": 270,
+      "x": 20,
+      "y": 119
+    },
+    "cta": {
+      "bottom": 793,
+      "height": 80.375,
+      "width": 278,
+      "x": 16,
+      "y": 712.625
+    },
+    "emblemRotate": "0deg",
+    "hero": {
+      "bottom": 833,
+      "height": 760,
+      "width": 310,
+      "x": 0,
+      "y": 73
+    },
+    "labels": [
+      {
+        "right": 66.53125,
+        "text": "Wallet",
+        "x": 9.59375,
+        "y": 430.234375
+      },
+      {
+        "right": 303.5,
+        "text": "Transfer",
+        "x": 236.84375,
+        "y": 430.234375
+      },
+      {
+        "right": 303.5,
+        "text": "Processed",
+        "x": 226.046875,
+        "y": 702.03125
+      },
+      {
+        "right": 58.234375,
+        "text": "Sent",
+        "x": 9.59375,
+        "y": 702.03125
+      }
+    ],
+    "mode": "running",
+    "overflow": false,
+    "phone": {
+      "bottom": 891.886474609375,
+      "height": 516.875,
+      "width": 265,
+      "x": 22.5,
+      "y": 375.011474609375
+    },
+    "phoneTranslate": "0px 0.88649px",
+    "service": {
+      "bottom": 1014.6875,
+      "height": 81.6875,
+      "width": 270,
+      "x": 20,
+      "y": 933
+    },
+    "width": 320,
+    "phase": "final-production"
+  },
+  {
+    "copy": {
+      "bottom": 302.828125,
+      "height": 183.828125,
+      "width": 332,
+      "x": 24,
+      "y": 119
+    },
+    "cta": {
+      "bottom": 834.6875,
+      "height": 72,
+      "width": 332,
+      "x": 24,
+      "y": 762.6875
+    },
+    "emblemRotate": "0deg",
+    "hero": {
+      "bottom": 874.6875,
+      "height": 801.6875,
+      "width": 380,
+      "x": 0,
+      "y": 73
+    },
+    "labels": [
+      {
+        "right": 70.734375,
+        "text": "Wallet",
+        "x": 13.796875,
+        "y": 433.5625
+      },
+      {
+        "right": 370,
+        "text": "Transfer",
+        "x": 303.34375,
+        "y": 433.5625
+      },
+      {
+        "right": 370,
+        "text": "Processed",
+        "x": 292.546875,
+        "y": 730.375
+      },
+      {
+        "right": 62.4375,
+        "text": "Sent",
+        "x": 13.796875,
+        "y": 730.375
+      }
+    ],
+    "mode": "running",
+    "overflow": false,
+    "phone": {
+      "bottom": 929.8675537109376,
+      "height": 555.890625,
+      "width": 285,
+      "x": 47.5,
+      "y": 373.9769287109375
+    },
+    "phoneTranslate": "0px -2.81996px",
+    "service": {
+      "bottom": 1031.578125,
+      "height": 56.890625,
+      "width": 332,
+      "x": 24,
+      "y": 974.6875
+    },
+    "width": 390,
+    "phase": "final-production"
+  },
+  {
+    "copy": {
+      "bottom": 366.421875,
+      "height": 247.421875,
+      "width": 662,
+      "x": 24,
+      "y": 119
+    },
+    "cta": {
+      "bottom": 877.59375,
+      "height": 72,
+      "width": 662,
+      "x": 24,
+      "y": 805.59375
+    },
+    "emblemRotate": "0deg",
+    "hero": {
+      "bottom": 917.59375,
+      "height": 844.59375,
+      "width": 710,
+      "x": 0,
+      "y": 73
+    },
+    "labels": [
+      {
+        "right": 90.53125,
+        "text": "Wallet",
+        "x": 33.59375,
+        "y": 437
+      },
+      {
+        "right": 683.5,
+        "text": "Transfer",
+        "x": 616.84375,
+        "y": 437
+      },
+      {
+        "right": 683.5,
+        "text": "Processed",
+        "x": 606.046875,
+        "y": 759.5625
+      },
+      {
+        "right": 82.234375,
+        "text": "Sent",
+        "x": 33.59375,
+        "y": 759.5625
+      }
+    ],
+    "mode": "running",
+    "overflow": false,
+    "phone": {
+      "bottom": 978.3732299804688,
+      "height": 555.890625,
+      "width": 285,
+      "x": 212.5,
+      "y": 422.4826049804687
+    },
+    "phoneTranslate": "0px 2.77949px",
+    "service": {
+      "bottom": 1074.484375,
+      "height": 56.890625,
+      "width": 662,
+      "x": 24,
+      "y": 1017.59375
+    },
+    "width": 720,
+    "phase": "final-production"
+  },
+  {
+    "copy": {
+      "bottom": 380.140625,
+      "height": 240.28125,
+      "width": 404,
+      "x": 30.71875,
+      "y": 139.859375
+    },
+    "cta": {
+      "bottom": 458.140625,
+      "height": 48,
+      "width": 404,
+      "x": 30.71875,
+      "y": 410.140625
+    },
+    "emblemRotate": "-1.15746e-05deg",
+    "hero": {
+      "bottom": 526,
+      "height": 445,
+      "width": 758,
+      "x": 0,
+      "y": 81
+    },
+    "labels": [
+      {
+        "right": 748.296875,
+        "text": "Wallet",
+        "x": 691.359375,
+        "y": 150.828125
+      },
+      {
+        "right": 748.296875,
+        "text": "Transfer",
+        "x": 681.640625,
+        "y": 214.28125
+      },
+      {
+        "right": 748.296875,
+        "text": "Processed",
+        "x": 670.84375,
+        "y": 434.25
+      },
+      {
+        "right": 748.296875,
+        "text": "Sent",
+        "x": 699.65625,
+        "y": 497.6875
+      }
+    ],
+    "mode": "running",
+    "overflow": false,
+    "phone": {
+      "bottom": 578.7296142578125,
+      "height": 489.9999694824219,
+      "width": 249,
+      "x": 416.890625,
+      "y": 88.72964477539062
+    },
+    "phoneTranslate": "0px -5.27035px",
+    "service": {
+      "bottom": 764.59375,
+      "height": 148.59375,
+      "width": 216.1875,
+      "x": 30.71875,
+      "y": 616
+    },
+    "width": 768,
+    "phase": "final-production"
+  },
+  {
+    "copy": {
+      "bottom": 433.890625,
+      "height": 272.78125,
+      "width": 762.578125,
+      "x": 57.59375,
+      "y": 161.109375
+    },
+    "cta": {
+      "bottom": 511.890625,
+      "height": 48,
+      "width": 762.578125,
+      "x": 57.59375,
+      "y": 463.890625
+    },
+    "emblemRotate": "-0.54621deg",
+    "hero": {
+      "bottom": 601,
+      "height": 520,
+      "width": 1430,
+      "x": 0,
+      "y": 81
+    },
+    "labels": [
+      {
+        "right": 1169.328125,
+        "text": "Wallet",
+        "x": 1099.203125,
+        "y": 191.6875
+      },
+      {
+        "right": 1409.921875,
+        "text": "Transfer",
+        "x": 1329.09375,
+        "y": 191.6875
+      },
+      {
+        "right": 1415.859375,
+        "text": "Processed",
+        "x": 1323.15625,
+        "y": 490.5
+      },
+      {
+        "right": 1164.765625,
+        "text": "Sent",
+        "x": 1103.765625,
+        "y": 490.5
+      }
+    ],
+    "mode": "running",
+    "overflow": false,
+    "phone": {
+      "bottom": 683.8612976074219,
+      "height": 565,
+      "width": 289.65625,
+      "x": 757.890625,
+      "y": 118.86129760742188
+    },
+    "phoneTranslate": "0px 4.8613px",
+    "service": {
+      "bottom": 784.734375,
+      "height": 81.734375,
+      "width": 408.9375,
+      "x": 57.59375,
+      "y": 703
+    },
+    "width": 1440,
+    "phase": "final-production"
+  }
+]

@@ -1,0 +1,12 @@
+node_modules/
+.yarn-cache*/
+.next/
+.env*
+!.env.example
+*.tsbuildinfo
+coverage/
+test-results/
+
+.open-next/
+.wrangler/
+.dev.vars*
