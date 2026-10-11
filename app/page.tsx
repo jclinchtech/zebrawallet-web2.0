@@ -3,11 +3,12 @@ import { Send, ReceiptText, Phone } from "lucide-react";
 import { ButtonLink } from "@/components/button";
 import { HeroArt } from "@/components/hero-art";
 import { pageMetadata } from "@/lib/site";
-export const metadata=pageMetadata("Your money. Within reach.","Everyday banking through the built-in ZebraWallet app on your feature phone. Send money, pay bills and buy airtime without mobile data.","/");
+export const metadata=pageMetadata("No Internet, no airtime, no USSD. No problem. Transact with ZebraWallet.","Everyday banking through the built-in ZebraWallet app on your feature phone. Send money, pay bills and buy airtime without mobile data.","/");
 const services=[{Icon:Send,title:"Send money",copy:"To family, friends and businesses."},{Icon:ReceiptText,title:"Pay bills",copy:"Take care of your everyday essentials."},{Icon:Phone,title:"Buy airtime",copy:"Top up and stay connected."}];
 export default function Home(){return <>
   <section className="home-hero dark"><div className="wrap hero-layout">
-    <div className="hero-copy"><h1>Your money.<br/><span>Within reach.</span></h1><p>Send money, pay bills and buy airtime through the built-in ZebraWallet app on your feature phone. No mobile data needed.</p></div>
+    {/* Owner-confirmed access proposition, with short copy and responsive headline breaks. */}
+    <div className="hero-copy"><h1><span className="hero-condition">No Internet,</span><span className="hero-condition">no airtime, no USSD.</span><span className="hero-resolution">No problem.</span></h1><p className="hero-tagline">Transact with ZebraWallet.</p><p className="hero-description">Send money, pay bills and buy airtime through the built-in ZebraWallet app on your feature phone.</p></div>
     <HeroArt />
     <div className="hero-actions"><ButtonLink href="https://online.zebrawallet.org/signup">Get started</ButtonLink><ButtonLink href="#how-it-works" variant="secondary">See how it works</ButtonLink></div>
   </div></section>

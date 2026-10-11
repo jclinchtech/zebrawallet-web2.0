@@ -1,0 +1,32 @@
+[
+  {
+    "path": "/",
+    "status": 200,
+    "headline": true
+  },
+  {
+    "path": "/about-us/",
+    "status": 200,
+    "headline": null
+  },
+  {
+    "path": "/contact-us/",
+    "status": 200,
+    "headline": null
+  },
+  {
+    "path": "/privacy-policy/",
+    "status": 200,
+    "headline": null
+  },
+  {
+    "path": "/terms-of-service/",
+    "status": 200,
+    "headline": null
+  },
+  {
+    "path": "/account-deletion/",
+    "status": 200,
+    "headline": null
+  }
+]

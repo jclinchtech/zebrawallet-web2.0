@@ -1,6 +1,6 @@
 # Cloudflare deployment
 
-The full Next.js application runs through OpenNext on Cloudflare Workers at https://zebra.jclinchtech.com. Root App Router, server-rendered Contact, both API handlers and all six public routes are retained.
+The full Next.js application is prepared to run through OpenNext on Cloudflare Workers at https://zebra.jclinchtech.com. The initial October 9 deployment was published after Sunny approved Cloudflare's default deployment token. The October 11 hero revision is verified locally and has not been committed, pushed or published. Root App Router, server-rendered Contact, both API handlers and all six public routes are retained.
 
 ## Build and release
 
@@ -26,3 +26,11 @@ Before enabling collection, configure verified sender/SMTP delivery, existing Ma
 ## Verification
 
 Deployment status, version identifiers, runtime checks and public desktop/mobile captures belong in `VERIFICATION.md` and the root `log.md`. Do not mark the site live until its exact HTTPS hostname serves the reviewed application.
+
+## Current dashboard handoff - October 9
+
+Existing GitHub connection: jclinchtech/zebrawallet-web2.0, main. Worker/project name: zebrawallet-web. Root: /. Build: yarn node scripts/build-cloudflare.mjs. Deploy: yarn wrangler deploy. Preview builds: disabled. These explicit commands work with the reviewed remote commit even before local cf aliases are committed.
+
+The earlier token-scope hold was resolved by Sunny's explicit approval of Cloudflare's documented default deployment token. The approved initial deployment completed. October 9 public HTTP evidence confirms the exact HTTPS hostname, all six routes, canonicals, security headers, prepared images and styled 404. Contact showed its unavailable state; origin-less API probes were rejected with 403. No real form messages or subscriptions were sent. Credential permissions remain unchanged in this revision.
+
+Windows workerd local preview crashed during preparation; the initial Linux Cloudflare build and public HTTPS checks subsequently succeeded. Fresh Cloudflare build/runtime checks are still required when the October 11 revision is published. Local Next verification is not proof that this revision is live.

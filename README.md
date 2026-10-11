@@ -43,3 +43,7 @@ The homepage runs gentle CSS loops while visible, with reduced-motion settings a
 With the local preview running, `node scripts/review-hero-motion.mjs` serves a loopback-only review page at port 3102. Its controls seek phone/emblem endpoints or simulate reduced/hidden/static states. It uses the preview's actual HTML/CSS and controller, with hydration removed. Footer preference integration must be tested on port 3100, not this review clone. Review controls are outside the website after its footer and are never shipped as a public route.
 
 See LAUNCH-CHECKLIST.md for the remaining provider configuration, owner review, device/accessibility checks and separate deployment steps. All six public page implementations are present; provider delivery is unavailable until configured.
+
+## Cloudflare hosting preparation - October 9
+
+See DEPLOYMENT.md for the verified OpenNext build, exact zebra.jclinchtech.com configuration and current dashboard handoff. Sunny approved the default token and the initial deployment was published at https://zebra.jclinchtech.com. The October 11 hero revision is verified locally at http://127.0.0.1:3104 and is awaiting publication. Provider forms remain unavailable. No commit or push performed by Stark.

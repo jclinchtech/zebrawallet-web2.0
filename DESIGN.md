@@ -38,8 +38,14 @@ Shared tokens and responsive styles: `app/globals.css`. Shared navigation/footer
 
 The phone floats continuously by 6px each way over six seconds; below 768px it moves 3px. The emblem adds 4px movement and 2 degrees over eight seconds, reduced to 2px and its fixed original angle on mobile. Additive translate/rotate preserve the original phone centering and emblem transform. Headline and CTAs remain stationary.
 
-Faint grid lines and angular yellow payment paths stay behind the artwork. Paths use a 2px non-scaling stroke; travelling highlights are 10px and corner points 12px. Wallet, Transfer, Processed and Sent are decorative stages, with no live transaction claim. At 768 through 1023px a compact path to the right clears the phone screen and emblem. Mobile uses one path. Corner labels stay readable at phone edges.
+Faint grid lines and four angular yellow payment paths stay behind the artwork. Paths use a 4px non-scaling stroke; travelling highlights and corner points are 14px. Wallet funds flow into the handset, then Send money, Pay bills and Airtime flow out. These are decorative banking cues, with no live transaction claim. Static labels use an independent foreground layer; translating track containers are clipped inside their background layer to prevent document overflow. Mobile paths flank the phone, with transfer above its banking screen and Airtime above the opaque CTA. Tablet positioning preserves the phone overhang and clear services.
 
 Shared floating easing is cubic-bezier(.77,0,.175,1); travelling highlights are linear. CSS animates transforms and opacity, with a small event-driven controller and no animation dependencies. Motion starts after the phone loads, pauses offscreen or when the document is hidden, and resumes without resetting its phase.
 
 The hero has no pause button or illustrative-view caption, per Sunny's revision. A discreet native Reduce motion checkbox in the shared footer provides a 44px labelled target and visible focus. Its browser-local boolean persists across visits and tabs; device reduced-motion settings always take priority. Storage failures retain a session preference, and unsupported browser APIs or no JavaScript produce a complete static hero. CSS enforces device reduction immediately, including during a session.
+
+## Owner-confirmed hero revision: 2026-10-11
+
+Headline: No Internet, no airtime, no USSD. No problem. Supporting line: Transact with ZebraWallet. Brief description names the built-in feature-phone app and the three existing banking services. This owner-confirmed proposition does not add a no-network or universal-offline promise.
+
+Hero headline is cream, with yellow No problem. Responsive line wrapping replaces the previous forced nowrap. The longer headline receives a 620px desktop hero and 900-960px mobile composition with short copy and generous separation. Buttons retain the shared component and fixed opaque mobile surface. Tablet artwork is lowered to preserve visible overhang. Phone/emblem floating tokens, readiness/visibility/preference controller and root App Router are retained. No new dependency.
