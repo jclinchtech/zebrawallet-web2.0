@@ -4,8 +4,8 @@
   "private": true,
   "packageManager": "yarn@1.22.22",
   "scripts": {
-    "dev": "next dev --hostname 127.0.0.1 --port 3100",
-    "build": "next build",
+    "dev": "node scripts/dev-port.mjs --hostname 127.0.0.1 --port 3100",
+    "build": "next build --webpack",
     "start": "next start --hostname 127.0.0.1 --port 3100",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",

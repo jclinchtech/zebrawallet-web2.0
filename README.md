@@ -1,10 +1,10 @@
 # ZebraWallet website 2.0
 
-Six-page public website implementing the approved Signal/01 composition with feature-phone banking, root-level Next.js App Router, strict TypeScript and Yarn. Original mockups and project records are preserved.
+Seven-page public website implementing the approved Signal/01 composition with feature-phone banking, root-level Next.js App Router, strict TypeScript and Yarn. Original mockups and project records are preserved.
 
 ## Local preview
 
-Yarn 1.22.22 is pinned in package.json. Install with `yarn install --frozen-lockfile`. Use `yarn dev` for development, or `yarn build` followed by `yarn start` for the production preview. Both previews bind only to `http://127.0.0.1:3100`.
+Yarn 1.22.22 is pinned in package.json. Install with `yarn install --frozen-lockfile`. Use `yarn dev` for development, or `yarn build` followed by `yarn start` for the production preview. Development starts at `http://127.0.0.1:3100` and automatically selects the next available port if that one is occupied. The production preview remains bound to `http://127.0.0.1:3100`.
 
 Run `yarn test`, `yarn typecheck`, `yarn lint` and `yarn build` as distinct verification gates. Windows restricted execution may need native-compiler access outside its sandbox. This does not require exposing the preview to the network.
 
@@ -13,6 +13,8 @@ The application uses root `app/`, `components/` and `lib/`. Do not introduce `sr
 ## Delivery configuration
 
 Copy `.env.example` to `.env.local` and fill values privately. All provider credentials remain server-side. No database or customer authentication is added; customer actions continue to the existing ZebraWallet portal.
+
+Customer portal destinations are centralized in `lib/portal-links.ts`. Change the signup and login URLs there. The portal currently exposes no verified account-recovery link, so `accountRecovery` remains unset until the API/portal team provides its canonical destination.
 
 Contact requires SMTP host, port 465 or 587, user, password and a verified plain-email `SMTP_FROM`. The recipient is fixed to `info@zebrawallet.org`; the visitor is Reply-To. Port 587 requires STARTTLS and certificates are validated. Configure the sender domain's SPF/DKIM/DMARC with the provider before launch. Provider acceptance means accepted for delivery, not inbox receipt.
 
@@ -34,7 +36,7 @@ Next 16.3.8 and React 19.3.0 were installed from the primary npm registry on 202
 
 ## Public routes
 
-Home, About, Contact, Privacy policy, Terms of service and Account deletion use the shared visual system. Services and How it works link to homepage anchors. Agent enquiries use `/contact-us/?enquiry=agent`. Newsletter is on Contact. The footer links every public page. Metadata, canonicals, sitemap, robots, favicon variants and a styled 404 are included.
+Home, About, Contact, Privacy policy, Terms of service, Account deletion and Statistics use the shared visual system. Services and How it works link to homepage anchors. Agent enquiries use `/contact-us/?enquiry=agent`. Newsletter is on Contact. The footer links every public page. Metadata, canonicals, sitemap, robots, favicon variants and a styled 404 are included.
 
 ## Motion review and launch
 
@@ -42,8 +44,14 @@ The homepage runs gentle CSS loops while visible, with reduced-motion settings a
 
 With the local preview running, `node scripts/review-hero-motion.mjs` serves a loopback-only review page at port 3102. Its controls seek phone/emblem endpoints or simulate reduced/hidden/static states. It uses the preview's actual HTML/CSS and controller, with hydration removed. Footer preference integration must be tested on port 3100, not this review clone. Review controls are outside the website after its footer and are never shipped as a public route.
 
-See LAUNCH-CHECKLIST.md for the remaining provider configuration, owner review, device/accessibility checks and separate deployment steps. All six public page implementations are present; provider delivery is unavailable until configured.
+See LAUNCH-CHECKLIST.md for the remaining provider configuration, owner review, device/accessibility checks and separate deployment steps. All seven public page implementations are present; provider delivery is unavailable until configured.
 
-## Cloudflare hosting preparation - October 9
+## Cloudflare hosting
 
-See DEPLOYMENT.md for the verified OpenNext build, exact zebra.jclinchtech.com configuration and current dashboard handoff. Sunny approved the default token and the initial deployment was published at https://zebra.jclinchtech.com. The October 11 hero revision is verified locally at http://127.0.0.1:3104 and is awaiting publication. Provider forms remain unavailable. No commit or push performed by Stark.
+See DEPLOYMENT.md for the verified OpenNext build and exact custom-domain configuration. Current release: https://zebra.jclinchtech.com, Worker version `23228257-1ef8-406d-9a0a-a75647205b32`, published October 24, 2026. The homepage contains the shared service overview and enlarged rotating labels. Statistics remain unavailable until the documented upstream serves the required live payload. Provider forms remain unavailable until server-side credentials and services are configured. No Git commit or push was performed.
+
+## Public statistics - October 15
+
+The homepage summary links to `/statistics/`. Both use only the documented live API at `https://web.zebrawallet.org`; the supplied sample is test-only and there is no mock fallback. See [STATISTICS.md](STATISTICS.md) for field mapping, validation, sparse histories, SSE relay and failure handling. The local production preview is http://127.0.0.1:3100/statistics/.
+
+Current verification details for the live-API implementation are recorded in `VERIFICATION.md`. The API team specified `https://web.zebrawallet.org`; recent read-only checks found the upstream unavailable. The page therefore shows unavailable values and never displays the sample fixture. No live statistics are claimed.

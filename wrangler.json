@@ -23,6 +23,7 @@
   ],
   "vars": {
     "SITE_ORIGIN": "https://zebra.jclinchtech.com",
+    "STATISTICS_API_BASE_URL": "https://web.zebrawallet.org/stats-api/",
     "TRUST_PROXY_IP": "false"
   }
 }

@@ -1,0 +1,214 @@
+[
+  {
+    "buttons": [
+      44,
+      44
+    ],
+    "chartStroke": "rgb(142, 102, 0)",
+    "doc": 1440,
+    "labelHeights": [
+      64,
+      64,
+      64,
+      64
+    ],
+    "rangeHeights": [
+      44,
+      44,
+      44,
+      44
+    ],
+    "route": "/statistics/",
+    "valueTops": [
+      709.171875,
+      709.171875,
+      709.171875,
+      709.171875
+    ],
+    "width": 1440
+  },
+  {
+    "buttons": [
+      44,
+      44
+    ],
+    "chartStroke": "rgb(142, 102, 0)",
+    "doc": 768,
+    "labelHeights": [
+      64,
+      64,
+      64,
+      64
+    ],
+    "rangeHeights": [
+      44,
+      44,
+      44,
+      44
+    ],
+    "route": "/statistics/",
+    "valueTops": [
+      701.359375,
+      701.359375,
+      701.359375,
+      701.359375
+    ],
+    "width": 768
+  },
+  {
+    "buttons": [
+      44,
+      44
+    ],
+    "chartStroke": "rgb(142, 102, 0)",
+    "doc": 390,
+    "labelHeights": [
+      60,
+      60,
+      60,
+      60
+    ],
+    "rangeHeights": [
+      44,
+      44,
+      44,
+      44
+    ],
+    "route": "/statistics/",
+    "valueTops": [
+      658.140625,
+      658.140625,
+      817.703125,
+      817.703125
+    ],
+    "width": 390
+  },
+  {
+    "buttons": [
+      44,
+      44
+    ],
+    "chartStroke": "rgb(142, 102, 0)",
+    "doc": 320,
+    "labelHeights": [
+      60,
+      60,
+      60,
+      60
+    ],
+    "rangeHeights": [
+      44,
+      44,
+      44,
+      44
+    ],
+    "route": "/statistics/",
+    "valueTops": [
+      666.953125,
+      666.953125,
+      827.3125,
+      827.3125
+    ],
+    "width": 320
+  },
+  {
+    "doc": 1440,
+    "images": true,
+    "labelHeights": [
+      64,
+      64,
+      64,
+      64
+    ],
+    "route": "/",
+    "sectionOrder": [
+      "home-hero dark",
+      "services",
+      "how-it-works",
+      "statistics-preview",
+      "agents"
+    ],
+    "valueTops": [
+      1780.640625,
+      1780.640625,
+      1780.640625,
+      1780.640625
+    ],
+    "width": 1440
+  },
+  {
+    "doc": 768,
+    "images": true,
+    "labelHeights": [
+      64,
+      64,
+      64,
+      64
+    ],
+    "route": "/",
+    "sectionOrder": [
+      "home-hero dark",
+      "services",
+      "how-it-works",
+      "statistics-preview",
+      "agents"
+    ],
+    "valueTops": [
+      1837.234375,
+      1837.234375,
+      1837.234375,
+      1837.234375
+    ],
+    "width": 768
+  },
+  {
+    "doc": 390,
+    "images": true,
+    "labelHeights": [
+      60,
+      60,
+      60,
+      60
+    ],
+    "route": "/",
+    "sectionOrder": [
+      "home-hero dark",
+      "services",
+      "how-it-works",
+      "statistics-preview",
+      "agents"
+    ],
+    "valueTops": [
+      2620.875,
+      2620.875,
+      2780.4375,
+      2780.4375
+    ],
+    "width": 390
+  },
+  {
+    "doc": 320,
+    "images": true,
+    "labelHeights": [
+      60,
+      60,
+      60,
+      60
+    ],
+    "route": "/",
+    "sectionOrder": [
+      "home-hero dark",
+      "services",
+      "how-it-works",
+      "statistics-preview",
+      "agents"
+    ],
+    "valueTops": [
+      2673.53125,
+      2673.53125,
+      2833.890625,
+      2833.890625
+    ],
+    "width": 320
+  }
+]

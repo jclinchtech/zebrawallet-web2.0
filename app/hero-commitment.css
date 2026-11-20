@@ -1,0 +1,5 @@
+/* The inclusion commitment stays legible alongside the hero artwork and actions. */
+.home-hero .hero-commitment{position:relative;z-index:4;max-width:48ch;margin:28px 0 0;color:var(--cream);font-size:15px;line-height:1.55}
+.home-hero .hero-commitment strong{color:var(--yellow);font-weight:700}
+@media(max-width:767px){.home-hero .hero-layout{min-height:clamp(990px,calc(930px + 16vw),1050px)}.home-hero .hero-actions{bottom:130px}.home-hero .hero-commitment{position:absolute;left:24px;right:24px;bottom:28px;max-width:none;margin:0;padding:12px;background:var(--charcoal);text-align:center;font-size:14px}}
+@media(max-width:359px){.home-hero .hero-commitment{left:16px;right:16px;bottom:20px}}

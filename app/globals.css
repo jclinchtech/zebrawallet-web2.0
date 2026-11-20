@@ -116,6 +116,21 @@
 [data-reduce-motion=true]{scroll-behavior:auto}
 [data-reduce-motion=true] .button:hover,[data-reduce-motion=true] .button:active{transform:none}
 
+/* Six core services share one calm, responsive overview below the feature-phone hero. */
+.services-heading{display:flex;align-items:end;justify-content:space-between;gap:36px;margin:0 0 46px}
+.services-heading h2{font-size:clamp(32px,4vw,48px);line-height:1.08;letter-spacing:-.04em}
+.services-heading h2 span{color:#8e6600}
+.services-heading p{max-width:34ch;color:var(--muted);font-size:16px;line-height:1.6}
+.services-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:0 48px}
+.service{gap:20px;padding:24px 12px 26px 0;border-top:1px solid var(--line);min-width:0}
+.service::after{display:none}
+.service-icon{width:52px;height:52px}
+.service h3{font-size:20px;letter-spacing:-.03em;margin:2px 0 7px}
+.service p{font-size:15px;line-height:1.55;max-width:27ch;color:var(--muted)}
+@media(max-width:1023px){.services-heading{align-items:start;margin-bottom:34px}.services-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 30px}.service{gap:14px;padding-block:20px}.service-icon{width:46px;height:46px}.service h3{font-size:19px}}
+@media(max-width:767px){.services-heading{display:block;margin-bottom:28px}.services-heading p{margin-top:16px;font-size:15px}.services-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 20px}.service{display:block;padding:18px 0 20px}.service-icon{width:46px;height:46px;margin:0 0 13px}.service h3{font-size:17px;line-height:1.25;margin:0 0 7px}.service p{font-size:14px;line-height:1.5}}
+@media(max-width:359px){.services-grid{gap:0 14px}.service h3{font-size:16px}.service p{font-size:13px}}
+
 /* Leave the service nodes below the floating emblem at every breakpoint. */
 .home-hero .hero-emblem{top:26%}
 @media(max-width:767px){.home-hero .hero-emblem{top:10%}}

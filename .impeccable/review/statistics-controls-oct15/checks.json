@@ -1,0 +1,29 @@
+[
+  {
+    "page": "home",
+    "badge": false,
+    "overflow": false,
+    "removedButtons": 0,
+    "width": 389
+  },
+  {
+    "page": "home",
+    "badge": false,
+    "overflow": false,
+    "width": 1440
+  },
+  {
+    "page": "statistics",
+    "badge": false,
+    "overflow": false,
+    "removedButtons": 0,
+    "width": 1440
+  },
+  {
+    "page": "statistics",
+    "badge": false,
+    "overflow": false,
+    "removedButtons": 0,
+    "width": 389
+  }
+]

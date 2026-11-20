@@ -1,0 +1,21 @@
+{
+  "homePause": {
+    "elapsedMs": 346615,
+    "unchanged": true,
+    "pressed": "true"
+  },
+  "homeResumed": "false",
+  "statsPausedAt": "2026-10-15T08:10:30.000Z",
+  "dailyRows": 31,
+  "dailyKeyboardValue": "14 Oct 2026, 13,140",
+  "availabilityRows": 31,
+  "availabilityValue": "13 Oct 2026, 100.00% uptime, 0s downtime",
+  "manualRefreshAt": "2026-10-15T08:12:20.000Z",
+  "manualRefreshStayedPaused": "true",
+  "dailyDataRows": 30,
+  "availabilityDataRows": 30,
+  "reducedMotion": {
+    "heroAnimation": "none",
+    "setting": "true"
+  }
+}

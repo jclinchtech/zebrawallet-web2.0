@@ -12,7 +12,7 @@ Sunny selected the original Signal/01 composition and authorized a six-page work
 
 ## Product Purpose
 
-Sunny clarified that ZebraWallet is a fintech/MFB in the banking industry, not a telecom company. Lead its public identity with financial services, money management, payments and agency banking. The supplied homepage presents money transfers, bill payments and airtime purchases; the official About page additionally describes deposits, withdrawals, disbursements and collections. Regulatory licensing has not been independently verified and must not be invented in design copy.
+Sunny clarified that ZebraWallet is a fintech/MFB in the banking industry, not a telecom company. Lead its public identity with financial services, money management, payments and agency banking. The supplied homepage presents money transfers, bill payments and airtime purchases; the official About page additionally describes deposits, withdrawals, disbursements and collections. The refreshed homepage summarizes six public service categories: bill payment, mobile top-up, disbursement, collections, fund deposit and fund transfer. The About page retains its named offering descriptions and provides the broader category overview. Regulatory licensing has not been independently verified and must not be invented in design copy.
 
 ## Users
 
@@ -40,3 +40,11 @@ Use the approved Signal/01 composition, charcoal/cream/yellow tokens, generous s
 ## Confirmed Positioning Correction
 
 The revised concepts must read as fintech/banking services made accessible through the built-in feature-phone app. The central story is money transfers and bill payments without mobile data, not SIM technology, feature-phone retail, a generic smartphone app or a conventional web dashboard. Show the feature phone and its banking interface together. Financial-interface examples are conceptual and must be visibly labelled as illustrative. Do not introduce debit/credit-card products, interest rates, lending, deposit insurance or regulatory endorsements without source evidence. Source of services: https://zebrawallet.org/about-us/ (consulted 2026-10-06). The feature-phone/built-in-app emphasis and no-mobile-data proposition come directly from Sunny's clarification.
+
+## Approved Statistics Extension: 2026-10-15
+
+Sunny approved a public `/statistics/` reporting page and a homepage preview after phone banking and before the agent invitation, within the existing Signal/01 world. The October 15 version used local fictional data and removed the sample badge and pause/refresh controls at Sunny's request. On October 21, the page and homepage were connected to the documented production site proxy at `https://zebrawallet.org`; the API is the only permitted display source. The sample JSON is now test-only. A fresh read-only check found `/stats-api/snapshot` returns the WordPress HTML page, so the local site truthfully reports unavailable statistics until the API contract is served. The same-origin SSE relay, validated normalization, retry behavior, WAT dates, exact integer-kobo conversion and sparse history rendering are implemented. This code update was deployed to zebra.jclinchtech.com on October 21 as Worker version `8df94831-c66b-4431-bcc9-ab051bae3286`. See `STATISTICS.md` for the wire contract and current source health. Existing `DESIGN.md`, tokens and sidecar are preserved.
+
+### Statistics presentation cleanup: 2026-10-15
+
+Sunny requested removal of the Demo data / Simulated updates badge and public Pause/Resume/Refresh buttons on both Home and Statistics. That October 15 version retained a small Sample figures / Updated timestamp and simulated updates; the October 21 live-API change supersedes that source and all sample-data disclosure. The page now shows live status and last-received time only when a valid API snapshot exists, with no synthetic fallback.

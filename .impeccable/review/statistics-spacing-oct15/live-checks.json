@@ -1,0 +1,20 @@
+[
+  {
+    "surface": "live",
+    "badge": false,
+    "gap": 96,
+    "overflow": false,
+    "padding": "96px",
+    "removedButtons": 0,
+    "width": 1440
+  },
+  {
+    "surface": "live",
+    "badge": false,
+    "gap": 56,
+    "overflow": false,
+    "padding": "56px",
+    "removedButtons": 0,
+    "width": 390
+  }
+]

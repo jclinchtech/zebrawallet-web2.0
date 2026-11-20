@@ -1,0 +1,44 @@
+[
+  {
+    "path": "/",
+    "status": 200,
+    "statisticsLink": true,
+    "demoLabel": true
+  },
+  {
+    "path": "/statistics/",
+    "status": 200,
+    "statisticsLink": true,
+    "demoLabel": true
+  },
+  {
+    "path": "/about-us/",
+    "status": 200,
+    "statisticsLink": true,
+    "demoLabel": null
+  },
+  {
+    "path": "/contact-us/",
+    "status": 200,
+    "statisticsLink": true,
+    "demoLabel": null
+  },
+  {
+    "path": "/privacy-policy/",
+    "status": 200,
+    "statisticsLink": true,
+    "demoLabel": null
+  },
+  {
+    "path": "/terms-of-service/",
+    "status": 200,
+    "statisticsLink": true,
+    "demoLabel": null
+  },
+  {
+    "path": "/account-deletion/",
+    "status": 200,
+    "statisticsLink": true,
+    "demoLabel": null
+  }
+]

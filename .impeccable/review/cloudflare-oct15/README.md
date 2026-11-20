@@ -1,0 +1,9 @@
+# Owner-authorized Cloudflare publication - October15
+
+Initial published version32c75fd8-fa94-4017-b52f-cb6c0e9ad37b, Worker zebrawallet-web, exact custom domain zebra.jclinchtech.com. Eight new assets uploaded; Worker gzip1312.25KiB; startup25ms. Public-http-initial.json verified all seven pages/canonicals/footer navigation, ten sampled static assets, Statistics sitemap and styled404. No claim that a Content-Security-Policy header is configured: the report records its absence; existing security configuration was not expanded in this release.
+
+A new deployment login was specifically approved by Sunny: account/user/zone read, Workers scripts/routes write, refreshable OS-keyring storage. The official keyring helper was installed through Wrangler; no project dependency changed. No OAuth token, refresh token or authorization code is included in evidence. Localhost flow did not establish a usable session; approved device flow succeeded. OpenNext's Windows local-runtime deploy wrapper failed; the fully built/dry-run-verified static-cache bundle published with direct Wrangler (OPEN_NEXT_DEPLOY=true).
+
+The follow-up Statistics hero-spacing correction is recorded in ../statistics-spacing-oct15 and current DEPLOYMENT.md. Public-http.json will hold final route checks. No paid binding/plan change, unrelated account/resource mutation, Git commit/push, or SMTP/Mailchimp send/subscription. A direct Worker upload does not synchronize Git source; later Git-triggered builds still use the remote checkout.
+
+Final spacing-corrected release:dd7d9be7-804c-44f1-ad0b-fb5b76143abf; deployed to exact custom domain. Two assets updated, gzip1312.24KiB, Worker startup21ms. Final seven-route/canonical/static/sitemap/404 verification is public-http.json. Live spacing screenshots/geometry are in ../statistics-spacing-oct15. Prior initial-version evidence retained separately.

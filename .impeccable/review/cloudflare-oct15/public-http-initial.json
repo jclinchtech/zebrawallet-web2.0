@@ -1,0 +1,147 @@
+{
+  "checkedAt": "2026-10-15T09:21:45.589Z",
+  "origin": "https://zebra.jclinchtech.com",
+  "pages": [
+    {
+      "route": "/",
+      "status": 200,
+      "url": "https://zebra.jclinchtech.com/",
+      "title": "No Internet, no airtime, no USSD. No problem. Transact with ZebraWallet. | ZebraWallet",
+      "canonical": "https://zebra.jclinchtech.com/",
+      "statisticsLink": true,
+      "sample": true,
+      "removedToolbar": true,
+      "hero": true,
+      "contentSecurityPolicy": false
+    },
+    {
+      "route": "/statistics/",
+      "status": 200,
+      "url": "https://zebra.jclinchtech.com/statistics/",
+      "title": "Platform statistics · Demo | ZebraWallet",
+      "canonical": "https://zebra.jclinchtech.com/statistics/",
+      "statisticsLink": true,
+      "sample": true,
+      "removedToolbar": true,
+      "hero": null,
+      "contentSecurityPolicy": false
+    },
+    {
+      "route": "/about-us/",
+      "status": 200,
+      "url": "https://zebra.jclinchtech.com/about-us/",
+      "title": "About us | ZebraWallet",
+      "canonical": "https://zebra.jclinchtech.com/about-us/",
+      "statisticsLink": true,
+      "sample": null,
+      "removedToolbar": true,
+      "hero": null,
+      "contentSecurityPolicy": false
+    },
+    {
+      "route": "/contact-us/",
+      "status": 200,
+      "url": "https://zebra.jclinchtech.com/contact-us/",
+      "title": "Contact us | ZebraWallet",
+      "canonical": "https://zebra.jclinchtech.com/contact-us/",
+      "statisticsLink": true,
+      "sample": null,
+      "removedToolbar": true,
+      "hero": null,
+      "contentSecurityPolicy": false
+    },
+    {
+      "route": "/privacy-policy/",
+      "status": 200,
+      "url": "https://zebra.jclinchtech.com/privacy-policy/",
+      "title": "Privacy policy | ZebraWallet",
+      "canonical": "https://zebra.jclinchtech.com/privacy-policy/",
+      "statisticsLink": true,
+      "sample": null,
+      "removedToolbar": true,
+      "hero": null,
+      "contentSecurityPolicy": false
+    },
+    {
+      "route": "/terms-of-service/",
+      "status": 200,
+      "url": "https://zebra.jclinchtech.com/terms-of-service/",
+      "title": "Terms of service | ZebraWallet",
+      "canonical": "https://zebra.jclinchtech.com/terms-of-service/",
+      "statisticsLink": true,
+      "sample": null,
+      "removedToolbar": true,
+      "hero": null,
+      "contentSecurityPolicy": false
+    },
+    {
+      "route": "/account-deletion/",
+      "status": 200,
+      "url": "https://zebra.jclinchtech.com/account-deletion/",
+      "title": "Account deletion | ZebraWallet",
+      "canonical": "https://zebra.jclinchtech.com/account-deletion/",
+      "statisticsLink": true,
+      "sample": null,
+      "removedToolbar": true,
+      "hero": null,
+      "contentSecurityPolicy": false
+    }
+  ],
+  "assets": [
+    {
+      "path": "/_next/static/media/manrope_latin-s.p.1p_a2k8qd5zhp.woff2",
+      "status": 200,
+      "type": "font/woff2"
+    },
+    {
+      "path": "/_next/static/chunks/0oas3go3cvpz_.css",
+      "status": 200,
+      "type": "text/css"
+    },
+    {
+      "path": "/_next/static/chunks/3s6nzrbk-8mnv.js",
+      "status": 200,
+      "type": "text/javascript"
+    },
+    {
+      "path": "/_next/static/chunks/19mx3mg6lkumu.js",
+      "status": 200,
+      "type": "text/javascript"
+    },
+    {
+      "path": "/_next/static/chunks/3g4px251sg85e.js",
+      "status": 200,
+      "type": "text/javascript"
+    },
+    {
+      "path": "/_next/static/chunks/3-uj775uv9fyt.js",
+      "status": 200,
+      "type": "text/javascript"
+    },
+    {
+      "path": "/_next/static/chunks/turbopack-32ytwcvelf6i0.js",
+      "status": 200,
+      "type": "text/javascript"
+    },
+    {
+      "path": "/_next/static/chunks/24a11_xg4jusp.js",
+      "status": 200,
+      "type": "text/javascript"
+    },
+    {
+      "path": "/_next/static/chunks/33o5xwcm_o16c.js",
+      "status": 200,
+      "type": "text/javascript"
+    },
+    {
+      "path": "/_next/static/chunks/34_736ca5o4el.js",
+      "status": 200,
+      "type": "text/javascript"
+    }
+  ],
+  "sitemap": {
+    "status": 200,
+    "hasStatistics": true
+  },
+  "notFound": 404
+}
