@@ -10,7 +10,8 @@ import { pageMetadata } from "@/lib/site";
 import { portalLinks } from "@/lib/portal-links";
 import { publicServices } from "@/lib/services";
 
-export const metadata = pageMetadata("No Internet, no airtime, no USSD. No problem. Transact with ZebraWallet.", "Everyday banking through the built-in ZebraWallet app on your feature phone. Send money, pay bills and buy airtime without mobile data.", "/");
+// Lead browser tab title with ZebraWallet so truncated tabs retain brand identity.
+export const metadata = pageMetadata("ZebraWallet | No Internet, no airtime, no USSD. No problem. Transact with ZebraWallet.", "Everyday banking through the built-in ZebraWallet app on your feature phone. Send money, pay bills and buy airtime without mobile data.", "/", { exactTitle: true });
 const serviceIcons = { receipt: ReceiptText, phone: Phone, send: Send, collect: CircleDollarSign, deposit: Wallet, transfer: ArrowLeftRight } as const;
 
 export default async function Home() {

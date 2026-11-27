@@ -223,3 +223,8 @@
 
 - Added the owner-supplied goal of financially including 1.5 million vulnerable women in SMEs by 2028 at the base of the homepage hero. Files: `app/page.tsx`, `components/hero-commitment.tsx`, `app/hero-commitment.css`. Preserved pre-existing uncommitted website work.
 - Verification: 58 tests, typecheck and lint passed on retry; the design detector reported no findings. The production build stalled and was stopped; the local browser preview timed out, so desktop/mobile screenshot review remains pending. No commit or push was made. The repository already contained substantial unrelated uncommitted changes; isolate the requested change against Git HEAD and verify the committed version before pushing.
+
+## 2026-11-27 - Homepage browser tab title brand prefix
+
+- Updated homepage metadata to lead with `ZebraWallet | No Internet, no airtime, no USSD. No problem. Transact with ZebraWallet.` without duplicating the trailing `| ZebraWallet` suffix, keeping subpage `<Title> | ZebraWallet` formatting intact (`lib/site.ts`, `app/page.tsx`, `tests/content.test.ts` synced across `zebrawallet-web-2.0` and `zebra-web2.0-github\website`).
+- Verification: `yarn test` (`10/10` files, `59/59` tests), `yarn typecheck`, and `yarn lint` passed in both repos; `yarn build` (`next build --webpack`, `12/12` routes) passed in `zebra-web2.0-github\website`; SHA-256 parity `MATCH=True` across all 3 edited files. Local changes remain uncommitted/unpushed pending explicit commit/push approval.

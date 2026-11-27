@@ -3,7 +3,19 @@ import { describe, expect, it } from "vitest";
 import legal from "@/content/legal.json";
 import sitemap from "@/app/sitemap";
 import { portalLinks } from "@/lib/portal-links";
+import { pageMetadata } from "@/lib/site";
 describe("source preservation and project conventions",()=>{
+  it("leads homepage browser metadata with ZebraWallet without duplicating the brand suffix",()=>{
+    const home = readFileSync("app/page.tsx","utf8");
+    const exactTitle = "ZebraWallet | No Internet, no airtime, no USSD. No problem. Transact with ZebraWallet.";
+    expect(home).toContain(exactTitle);
+    expect(home).toContain("exactTitle: true");
+    const homeMeta = pageMetadata(exactTitle,"desc","/",{exactTitle:true});
+    expect(homeMeta.title).toEqual({absolute:exactTitle});
+    expect(homeMeta.openGraph?.title).toBe(exactTitle);
+    const subMeta = pageMetadata("About us","desc","/about-us/");
+    expect(subMeta.title).toEqual({absolute:"About us | ZebraWallet"});
+  });
   it("uses root App Router and root import aliases",()=>{expect(existsSync("src")).toBe(false);expect(existsSync("app/layout.tsx")).toBe(true);expect(JSON.parse(readFileSync("tsconfig.json","utf8")).compilerOptions.paths["@/*"]).toEqual(["./*"]);});
   it("retains original effective date and full legal sections",()=>{const privacy=legal["privacy-policy"].blocks.map(b=>b.text).join("\n");expect(privacy).toContain("January 3, 2023");for(const heading of ["Images and Documents","Your Data Protection Rights","Managing Cookies"])expect(privacy).toContain(heading);expect(legal["terms-of-service"].blocks.map(b=>b.text).join(" ")).toContain("Governing Law");expect(legal["account-deletion"].blocks.map(b=>b.text).join(" ")).toContain("info@zebrawallet.org");});
   it("includes all seven public routes in the sitemap",()=>{expect(sitemap().map(p=>p.url)).toEqual(["https://zebrawallet.org/","https://zebrawallet.org/about-us/","https://zebrawallet.org/contact-us/","https://zebrawallet.org/statistics/","https://zebrawallet.org/privacy-policy/","https://zebrawallet.org/terms-of-service/","https://zebrawallet.org/account-deletion/"]);});
