@@ -1,0 +1,11 @@
+// Copy to a private deployment config and replace the KV namespace ID.
+{
+  "name": "zebrawallet-statistics-refresh",
+  "main": "statistics-refresh.ts",
+  "compatibility_date": "2026-10-09",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": false,
+  "triggers": { "crons": ["0 1 * * 1,4"] },
+  "kv_namespaces": [{ "binding": "STATISTICS_SNAPSHOT", "id": "REPLACE_WITH_SHARED_KV_NAMESPACE_ID" }],
+  "vars": { "STATISTICS_API_BASE_URL": "https://web.zebrawallet.org/stats-api/" }
+}

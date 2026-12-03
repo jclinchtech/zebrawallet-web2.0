@@ -4,8 +4,8 @@ export const DEFAULT_STATISTICS_API_BASE_URL = "https://web.zebrawallet.org/stat
 const SNAPSHOT_TIMEOUT_MS = 5_000;
 const SNAPSHOT_MAX_BYTES = 64 * 1024;
 
-export function getStatisticsApiUrl(endpoint: "snapshot" | "stream"): URL {
-  const configuredBase = process.env.STATISTICS_API_BASE_URL?.trim() || DEFAULT_STATISTICS_API_BASE_URL;
+export function getStatisticsApiUrl(endpoint: "snapshot" | "stream", baseUrl = process.env.STATISTICS_API_BASE_URL): URL {
+  const configuredBase = baseUrl?.trim() || DEFAULT_STATISTICS_API_BASE_URL;
   const base = new URL(configuredBase);
   if (base.protocol !== "https:" || base.username || base.password || base.search || base.hash) {
     throw new Error("Statistics API base URL must be a clean HTTPS URL");
@@ -45,8 +45,8 @@ async function readBoundedBody(response: Response, maxBytes: number): Promise<st
   return new TextDecoder().decode(body);
 }
 
-export async function fetchStatisticsSnapshot(fetcher: typeof fetch = fetch): Promise<StatisticsSnapshot> {
-  const response = await fetcher(getStatisticsApiUrl("snapshot"), {
+export async function fetchStatisticsSnapshot(fetcher: typeof fetch = fetch, baseUrl?: string): Promise<StatisticsSnapshot> {
+  const response = await fetcher(getStatisticsApiUrl("snapshot", baseUrl), {
     method: "GET",
     headers: { Accept: "application/json" },
     cache: "no-store",

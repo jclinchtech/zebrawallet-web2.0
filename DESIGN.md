@@ -55,3 +55,7 @@ The hero has no pause button or illustrative-view caption, per Sunny's revision.
 Headline: No Internet, no airtime, no USSD. No problem. Supporting line: Transact with ZebraWallet. Brief description names the built-in feature-phone app and the three existing banking services. This owner-confirmed proposition does not add a no-network or universal-offline promise.
 
 Hero headline is cream, with yellow No problem. Responsive line wrapping replaces the previous forced nowrap. The longer headline receives a 620px desktop hero and 900-960px mobile composition with short copy and generous separation. Buttons retain the shared component and fixed opaque mobile surface. Tablet artwork is lowered to preserve visible overhang. Phone/emblem floating tokens, readiness/visibility/preference controller and root App Router are retained. No new dependency.
+
+## Hero hierarchy update - 2026-12-01
+
+The service-name swap is the visual headline with a stable accessible heading; the no-internet proposition is supporting text. The feature-phone description sits in the services introduction. The 2027 inclusion goal remains in its own section.

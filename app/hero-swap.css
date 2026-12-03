@@ -11,10 +11,22 @@
   white-space: nowrap;
 }
 
-/* Keep the rotating service name as the hero's visual lead while the proposition remains the semantic heading. */
-.home-hero .hero-copy h1 {
-  font-size: clamp(42px, 4.6vw, 66px);
-  line-height: 1.06;
+/* The static accessible heading describes all services while the visual name rotates. */
+.home-hero .hero-copy .hero-service-heading {
+  font-size: 1rem;
+  line-height: 1.1;
+  margin: 0;
+}
+
+.home-hero .hero-copy .hero-proposition {
+  margin: 0;
+  font-size: clamp(19px, 2vw, 25px);
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.hero-proposition .hero-resolution {
+  color: var(--yellow);
 }
 
 .home-hero .hero-copy .hero-tagline {
@@ -118,9 +130,9 @@ html[data-reduce-motion="true"] .hero-service-swap__item:first-child {
 }
 
 @media (max-width: 767px) {
-  .home-hero .hero-copy h1 {
-    font-size: clamp(30px, 6.8vw, 40px);
-    line-height: 1.08;
+  .home-hero .hero-copy .hero-proposition {
+    font-size: clamp(17px, 5vw, 21px);
+    line-height: 1.35;
   }
 
   .home-hero .hero-copy .hero-tagline {

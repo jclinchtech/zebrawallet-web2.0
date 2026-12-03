@@ -1,3 +1,18 @@
+# Statistics snapshot update - 2026-12-01
+
+The site now displays a shared, validated snapshot rather than opening an upstream stream for each visitor. The historical material below describes the previous implementation and is superseded where it conflicts.
+
+The scheduled-only Worker in `workers/statistics-refresh.ts` fetches and validates the provider snapshot, writes it to shared KV, and preserves the last valid snapshot if a refresh fails. The example schedule runs at 01:00 UTC on Monday and Thursday. The site reads the same KV binding, shows the provider timestamp in WAT, labels reporting periods by snapshot, and flags a delayed refresh or old source data. Until a valid shared snapshot exists, statistics display as unavailable. The former stream route returns 410 and does not call upstream.
+
+## Activation prerequisites
+
+1. Verify the configured backend snapshot endpoint returns the documented JSON contract. A read-only GET on 2026-12-01 returned HTTP 404 with HTML; a valid JSON response and real data remain unverified.
+2. Provision or select a Cloudflare KV namespace and bind it as `STATISTICS_SNAPSHOT` in both the website Worker and the scheduled refresh Worker. Use the same actual namespace ID in both configurations. `workers/wrangler.statistics.example.jsonc` is a template, not a production configuration.
+3. Deploy the scheduled Worker and its twice-weekly trigger, and deploy the updated website only with the required authorization. Confirm an initial successful refresh, inspect the stored timestamp, then verify both routes, failure behavior and upstream request counts. No live provisioning, deployment, or source verification is implied by local tests.
+4. The local Next server without the Cloudflare binding intentionally reports statistics unavailable and makes no upstream calls.
+
+---
+
 # ZebraWallet public statistics
 
 ## Data source and current status

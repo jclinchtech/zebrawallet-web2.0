@@ -71,7 +71,7 @@ export function StatisticsChart({ title, description, points, format = "count", 
       <div className="statistics-x-axis" aria-hidden="true"><span>{reportDate(points[0].date)}</span><span>{reportDate(middle.date)}</span><span>{reportDate(points[points.length - 1].date)}</span></div>
       {hasGaps && <p className="statistics-coverage-note">Some dates have no reported value. Gaps are not counted as zero.</p>}
       <label className="statistics-explorer" htmlFor={id + "-range"}><span>Explore dates</span><input id={id + "-range"} type="range" min="0" max={points.length - 1} value={selected} onChange={event => setSelection(Number(event.target.value))} aria-valuetext={reportDate(point.date, true) + ", " + formatStatistic(point.value, format)} /></label>
-    </> : <p className="statistics-empty">{points.length ? "No reporting data is available for this period." : "Live reporting data is currently unavailable."}</p>}
+    </> : <p className="statistics-empty">{points.length ? "No reporting data is available for this period." : "Reporting data is currently unavailable."}</p>}
     <Button variant="text" size="small" className="statistics-table-toggle" aria-expanded={table} aria-controls={id + "-table"} onClick={() => setTable(!table)}>{table ? "Hide data table" : "View data table"}</Button>
     {table && <div id={id + "-table"} className="statistics-table-wrap"><table>
       <caption>{title}{format === "money" ? " · NGN" : ""}{latestNote ? " · Latest period: " + latestNote.toLowerCase() : ""}</caption>
@@ -119,7 +119,7 @@ export function AvailabilityPanel({ snapshot }: { snapshot: StatisticsSnapshot |
       <div className="statistics-incidents"><h3>Reported interruptions</h3>{rows.some(item => item.hasInterruption)
         ? <ul>{rows.filter(item => item.hasInterruption).map(item => <li key={item.date}><span>{reportDate(item.date, true)}<small>Interruption flagged in the API summary</small></span><strong>{formatDuration(item.downtimeSeconds)}</strong></li>)}</ul>
         : <p>No interruption was flagged in the returned intervals.</p>}</div>
-    </> : <p className="statistics-empty">{snapshot ? "No availability intervals have been returned." : "Live availability data is currently unavailable."}</p>}
+    </> : <p className="statistics-empty">{snapshot ? "No availability intervals have been returned." : "Availability data is currently unavailable."}</p>}
     <Button variant="text" size="small" aria-expanded={table} aria-controls={id + "-table"} onClick={() => setTable(!table)}>{table ? "Hide availability table" : "View availability table"}</Button>
     {table && <div id={id + "-table"} className="statistics-table-wrap"><table>
       <caption>Only API-reported availability intervals · WAT</caption>

@@ -59,8 +59,8 @@ export type MetricId = keyof StatisticsSnapshot["metrics"];
 export type MetricFormat = "count" | "money" | "percent";
 
 export const METRICS: ReadonlyArray<{ id: MetricId; label: string; period: string; format: MetricFormat }> = [
-  { id: "transactions", label: "Transactions processed", period: "Today so far", format: "count" },
-  { id: "valueKobo", label: "Transaction value", period: "Current week · NGN", format: "money" },
+  { id: "transactions", label: "Transactions processed", period: "Reported day", format: "count" },
+  { id: "valueKobo", label: "Transaction value", period: "Reported week · NGN", format: "money" },
   { id: "customers", label: "Customers onboarded", period: "Total to date", format: "count" },
   { id: "uptime", label: "System uptime", period: "Reporting window", format: "percent" },
 ];
